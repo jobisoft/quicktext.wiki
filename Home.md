@@ -4,5 +4,5 @@ Quicktext was originally developed by Emil Hesslow. However, at one point he was
 
 Volunteers will try to keep Quicktext going, but support will be limited.
 
-All documents in the _getting started_ section of this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
+Most documents in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
 
