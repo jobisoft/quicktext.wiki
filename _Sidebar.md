@@ -1,0 +1,8 @@
+Introduction
+* [What is Quicktext?](What-is-Quicktext%3F)
+
+Getting started
+* [Installation and creating a template](Installation-and-creating-a-template)
+* List of all supported tags
+* Script support
+* Sharing templates
