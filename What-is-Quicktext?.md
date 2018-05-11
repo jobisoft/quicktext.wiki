@@ -9,4 +9,4 @@ There are many easy ways to insert a template:
 * you can set up shortcuts like `Alt+1` to insert a specific template
 * via the keyword feature (just add a keyword to a template and then write that word in the email and press TAB, the keyword is then replaced by the template)
 
-If you are a new user to Quicktext, I recommend that you start with reading the pages of the _getting started_ section. They will help you with installing and setting up Quicktext.
+If you are a new user to Quicktext, start with reading the pages of the _getting started_ section. They will help you with installing and setting up Quicktext.
