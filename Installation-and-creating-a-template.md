@@ -1,4 +1,4 @@
-1. [Download](https://addons.mozilla.org/de/thunderbird/addon/quicktext/) the Quicktext extension. Save the xpi-file where ever you want. If you get an installation dialog in Firefox just cancel and right-click and save the file instead. The filename should end with .xpi. If for any reason it ends with .xpi.zip just remove the .zip.
+1. [Download](https://addons.mozilla.org/thunderbird/addon/quicktext/) the Quicktext extension. Save the xpi-file where ever you want. If you get an installation dialog in Firefox just cancel and right-click and save the file instead. The filename should end with .xpi. If for any reason it ends with .xpi.zip just remove the .zip.
 
 2. Open Thunderbird and click Tools -> Addons. Then just click Install and chose the xpi-file that you just downloaded. 
 
