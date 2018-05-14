@@ -6,3 +6,6 @@ Getting started
 * List of all supported tags
 * Script support
 * Sharing templates
+
+F.A.Q.
+* [What about Quicktext Pro?](What-about-Quicktext-Pro%3F)
