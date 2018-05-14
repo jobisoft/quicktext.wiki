@@ -1,6 +1,6 @@
-Quicktext is an extension for Thunderbird that lets you create templates that can be easily inserted into your own emails. Using Thunderbird, Quicktext is the perfect tool to help you quickly answer routine, repetitive emails. Quicktext performs both simple and complex tasks. The extension can insert different signatures into your emails depending on whom you are sending the email to.
+Quicktext is an extension for Thunderbird that lets you create templates that can be easily inserted into your own emails. Using Thunderbird, Quicktext is the perfect tool to help you quickly answer routine, repetitive emails. Quicktext performs both simple and complex tasks.
 
-Even better, you can use variables like `[[TO=firstname]]` to personalize your emails. You can also specify the subject and which attachments to add when creating a template for your email.
+For example, you can use variables like `[[TO=firstname]]` to personalize your emails. You can also specify the subject and which attachments to add when creating a template for your email.
 
 There are many easy ways to insert a template:
 * by toolbar
