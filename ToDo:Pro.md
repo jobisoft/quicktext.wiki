@@ -1,4 +1,4 @@
-SCRIPT, Import/Export, Import on Startup
+Import/Export, Import on Startup
 => Unknown, not tested yet
 
 CURSOR
