@@ -2,44 +2,82 @@
 
 `[[ATT=type|separator]]`
 
-Return the filename of the attachments and optional also the filesizes.
+Return the filename of each attachment and optional also its size.
 
 <table>
-<tr><td> type        </td><td> optional </td><td> A type of <b>name</b><sup>*</sup> just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
-<tr><td> seperator   </td><td> optional </td><td> If there are several attachments, this string is used for separating them. Examples are ", "<sup>*</sup> or "\n" or ",\n". </td></tr>
+<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b><sup>*</sup> just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
+<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Examples are ", "<sup>*</sup> or "\n" or ",\n". </td></tr>
 </table>
 
-example:
-[[ATT]]
-[[ATT=full]]
-[[CLIPBOARD]]
+Examples:
+
+`[[ATT]]` `[[ATT=full]]`
+
+***
+
+### CLIPBOARD
+
+`[[CLIPBOARD]]`
+
 Gets the current clipboard.
-example:
-[[CLIPBOARD]]
-[[COUNTER]]*
-Is an counter that increase everytime it gets inserted. Could be used to get unique numbers.
-example:
-[[COUNTER]]
-[[DATE=type]]
-Gets the date.
-type	[optional]	short, long
-Short: [XXX: what does it look i english]. Long: [XXX: what does it look i english]. The value depends on the language of you OS.
-example:
-[[DATE]]
-[[DATE=long]]
-[[FILE=path]]
-Gets the content of a local plaintext file. For remote files use URL and if you want an file to be added as attachment use the attachment field in the settings.
-path	[required]	
-The path to the local file.
-example:
-[[FILE=C:\file.txt]]
-[[FROM=type]]
+
+***
+
+### COUNTER
+
+`[[COUNTER]]`
+
+Is a counter that increase every time it gets inserted. Could be used to get unique numbers. It will return the same number, if used multiple times within the same template.
+
+***
+
+### DATE
+
+`[[DATE=type]]`
+
+Gets the current date.
+
+<table>
+<tr><td><i> type </i></td><td> optional </td><td> The type maybe <b>short</b><sup>*</sup> or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
+</table>
+
+Examples:
+
+`[[DATE]]` `[[DATE=long]]`
+
+***
+
+### FILE
+
+`[[FILE=path]]`
+
+Gets the content of a local plain text file. For remote files use URL and if you want a file to be added as an attachment use the attachment field in the Quicktext settings window.
+
+<table>
+<tr><td><i> path </i></td><td> [required] </td><td> The path to the local file. </td></tr>
+</table>
+
+Examples:
+
+`[[FILE=C:\file.txt]]`
+
+***
+
+### FROM
+
+`[[FROM=type]]`
+
 Gets the value from the from-field.
+
 type	[required]	email, firstname, lastname, fullname, displayname, nickname, ...
 First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. In the latest version of Quicktext you can use any value that you find here. Just lowercase the property name.
-example:
-[[FROM=firstname]]
-[[FROM=fullname]]
+
+Examples:
+
+`[[FROM=firstname]]` `[[FROM=fullname]]`
+
+***
+
 [[INPUT=name|type|default]]*
 Displays a prompt and you have fill in or choose a value.
 name	[required]	
@@ -104,6 +142,7 @@ If there is several recipient this string is used for separating them. Default i
 example:
 [[TO=firstname]]
 [[TO=fullname|,\n]]
+
 [[URL=url|data]]*
 Makes a POST-call to the specified url and insert the text that is returned.
 url	[required]	
@@ -113,6 +152,8 @@ This specifies what values that is POSTed to the url
 example:
 [[URL=http://example.com]]
 [[URL=http://example.com|to;from]]
+
+
 [[VERSION=type]]
 Gets the version of Thunderbird you use.
 type	[optional]	full, number
