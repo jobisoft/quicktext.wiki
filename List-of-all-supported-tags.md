@@ -78,35 +78,63 @@ Examples:
 
 ***
 
-[[INPUT=name|type|default]]*
+### INPUT
+
+`[[INPUT=name|type|default]]`
+
 Displays a prompt and you have fill in or choose a value.
+
 name	[required]	
 The name is showed in the prompt so you know what kind of value you should fill in.
 type	[optional]	text, select
 If you choose text you fill in the value and if you choose select you choose between predefined texts.
 default	[optional]	
 Don't need to be set if you use type text. But if you use type select its needs to be a ;-separated list.
-example:
-[[INPUT=freightnumber]]
-[[INPUT=title|select|Mr;Mrs;Ms]]
-[[ORGATT=separator]]*
-Gets the attachments from the mail you answering.
+
+Examples:
+
+`[[INPUT=freightnumber]]` `[[INPUT=title|select|Mr;Mrs;Ms]]`
+
+***
+
+### ORGATT
+
+`[[ORGATT=separator]]`
+
+Gets the attachments from the mail you are answering.
+
 separator	[optional]	
 If there is several attachments this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
-example:
-[[ORGATT]]
-[[ORGATT=\n]]
-[[ORGHEADER=type|separator]]*
+
+Examples:
+
+`[[ORGATT]]` `[[ORGATT=\n]]`
+
+***
+
+### ORGHEADER
+
+`[[ORGHEADER=type|separator]]`
+
 Gets the headers from the mail you answering.
+
 type	[required]	
 Which header you want. For example "to" or "reply-to".
 separator	[optional]	
 If there is several headers of the type you chosed this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
-example:
-[[ORGHEADER=to]]
-[[ORGHEADER=received|\n\n]]
-[[SCRIPT=name|...]]*
+
+Examples:
+
+`[[ORGHEADER=to]]` `[[ORGHEADER=received|\n\n]]`
+
+***
+
+### SCRIPT
+
+`[[SCRIPT=name|...]]`
+
 Runs a userscript with the specified name.
+
 name	[required]	
 The name of any of your scripts.
 ...		
@@ -114,50 +142,92 @@ Depends if the scripts needs extra arguments or not.
 example:
 [[SCRIPT=myscript]]
 [[SCRIPT=myscript|myvar1|myvar2]]
-[[SUBJECT]]
+
+***
+
+### SUBJECT
+
+`[[SUBJECT]]`
+
 Gets the subject.
-example:
-[[SUBJECT]]
-[[TEXT=group|name]]
-Inserts another text in this one.
+
+***
+
+### TEXT
+
+`[[TEXT=group|name]]`
+
+Inserts another template.
+
 group	[required]	
 The name of the group that the text is in.
 name	[required]	
 The name of the text you want to insert
-example:
-[[TEXT=mygroup|mytext]]
-[[TIME=type]]
+
+Examples:
+
+`[[TEXT=mygroup|mytext]]`
+
+***
+
+### TIME
+
+`[[TIME=type]]`
+
 Gets the time.
+
 type	[optional]	noseconds, seconds
 Noseconds: 11:37. Seconds: 11:37:54.
-example:
-[[TIME]]
-[[TIME=seconds]]
-[[TO=type|separator]]
+
+Examples:
+
+`[[TIME]]` `[[TIME=seconds]]`
+
+***
+
+### TO
+
+`[[TO=type|separator]]`
+
 Gets the value from the to-field.
+
 type	[required]	email, firstname, lastname, fullname, displayname, nickname, ...
 First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. In the latest version of Quicktext you can use any value that you find here. Just lowercase the property name.
 separator	[optional]	
 If there is several recipient this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
-example:
-[[TO=firstname]]
-[[TO=fullname|,\n]]
 
-[[URL=url|data]]*
-Makes a POST-call to the specified url and insert the text that is returned.
+Examples:
+
+`[[TO=firstname]]` `[[TO=fullname|,\n]]`
+
+***
+
+### URL
+
+`[[URL=url|data]]`
+
+Makes a POST, GET or OPTIONS call to the specified url and insert the text that is returned.
+
 url	[required]	
 The url that you want the call to be made to.
 data	[optional]	att, clipboard, counter, date, from, orgatt, orgheader, subject, time, to, version
 This specifies what values that is POSTed to the url
-example:
-[[URL=http://example.com]]
-[[URL=http://example.com|to;from]]
 
+Examples:
 
-[[VERSION=type]]
+`[[URL=http://example.com]]` `[[URL=http://example.com|to;from]]`
+
+***
+
+### VERSION
+
+`[[VERSION=type]]`
+
 Gets the version of Thunderbird you use.
+
 type	[optional]	full, number
 Full: Thunderbird 1.5.0.4. Number: 1.5.0.4.
-example:
-[[VERSION]]
-[[VERSION=number]]
+
+Examples:
+
+`[[VERSION]]` `[[VERSION=number]]`
