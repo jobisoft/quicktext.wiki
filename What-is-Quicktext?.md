@@ -5,7 +5,7 @@ Quicktext is an extension for Thunderbird that lets you create templates that ca
 For example, you can use variables like `[[TO=firstname]]` to personalize your emails. You can also specify the subject and which attachments to add when creating a template for your email.
 
 There are many easy ways to insert a template:
-* by toolbar
+* by toolbar (as seen in the above images)
 * by adding a button to the main-toolbar
 * you can right-click and choose a template
 * you can set up shortcuts like `Alt+1` to insert a specific template
