@@ -2,7 +2,7 @@ Quicktext script are created in the Quicktext settings window in the _scripts_ t
 
 ![](https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png)
 
-Once you have created a script with the name "TestScript" you can call it in one of your templates via
+Once you have created a script with the name "TestScript" you can call it in one of your templates:
 
 ```
 [[SCRIPT=TestScript]]
