@@ -6,7 +6,7 @@ Return the filename of each attachment and optional also its size.
 
 <table>
 <tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b><sup>*</sup> just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
-<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Examples are ", "<sup>*</sup> or "\n" or ",\n". </td></tr>
+<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
 </table>
 
 Examples:
@@ -85,10 +85,10 @@ Examples:
 
 `[[INPUT=name|type|options]]`
 
-Displays a prompt and you have fill in or choose a value.
+Displays a prompt and you have to fill in or choose a value.
 
 <table>
-<tr><td><i> name</i></td><td> [required] </td><td> The name is showed in the prompt so you know what kind of value you should fill in. </td></tr>
+<tr><td><i> name</i></td><td> [required] </td><td> The name is shown in the prompt so you know what kind of value you should fill in. </td></tr>
 <tr><td><i> type </i></td><td> [required] </td><td> If you choose <b>text</b> you will be prompted for the the value, if you choose <b>select</b> you can select one of the predefined options. </td></tr>
 <tr><td><i> options </i></td><td> [optional] </td><td> Does not need to be set if you use type <i>text</i>. But if you use type <i>select</i> its needs to be a semicolon-separated list.</td></tr>
 </table>
@@ -106,7 +106,7 @@ Examples:
 Gets the attachments from the mail you are answering.
 
 <table>
-<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Examples are ", "<sup>*</sup> or "\n" or ",\n".</td></tr>
+<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
 </table>
 Examples:
 
@@ -118,12 +118,12 @@ Examples:
 
 `[[ORGHEADER=type|separator]]`
 
-Gets the headers from the mail you answering.
+Gets the headers from the mail you are answering.
 
 type	[required]	
 Which header you want. For example "to" or "reply-to".
 separator	[optional]	
-If there is several headers of the type you chosed this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
+If there are several headers of the type you chose, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n".
 
 Examples:
 
@@ -196,7 +196,7 @@ Gets the value from the to-field.
 type	[required]	email, firstname, lastname, fullname, displayname, nickname, ...
 First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. In the latest version of Quicktext you can use any value that you find here. Just lowercase the property name.
 separator	[optional]	
-If there is several recipient this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
+If there is several recipient this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n".
 
 Examples:
 
@@ -225,7 +225,7 @@ Examples:
 
 `[[VERSION=type]]`
 
-Gets the version of Thunderbird you use.
+Gets the version of Thunderbird you are using.
 
 type	[optional]	full, number
 Full: Thunderbird 1.5.0.4. Number: 1.5.0.4.
