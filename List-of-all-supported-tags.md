@@ -5,7 +5,7 @@
 Return the filename of the attachments and optional also the filesizes.
 
 <table>
-<tr><td> type        </td><td> optional<br>[default:&nbsp;name] </td><td> A type of <b>name</b> just returns the names and <b>full</b> also returns the file size of each attachment. </td></tr>
+<tr><td> type        </td><td> optional<br>[default:&nbsp;name] </td><td> A type of <b>name</b> just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
 <tr><td> seperator   </td><td> optional<br>[default: , ] </td><td> If there are several attachments, this string is used for separating them. Examples are ", " or "\n" or ",\n". </td></tr>
 </table>
 
