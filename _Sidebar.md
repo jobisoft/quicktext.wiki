@@ -5,7 +5,7 @@ Introduction
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
 * List of all supported tags
-* Script support
+* [Script support](Script-support)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
