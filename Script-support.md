@@ -12,7 +12,7 @@ Quicktext scrips are written using the Javascript language, and what ever you re
 
 ### Example script
 
-A simplest script would be something like:
+A simple script would be something like:
 
 ```
 var date = new Date();
