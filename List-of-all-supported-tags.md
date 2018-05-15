@@ -5,7 +5,7 @@
 Return the filename of each attachment and optional also its size.
 
 <table>
-<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b><sup>*</sup> just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
+<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b> (default) just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
 <tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
 </table>
 
@@ -38,7 +38,7 @@ Returns a counter that increase every time it gets inserted. Could be used to ge
 Gets the current date.
 
 <table>
-<tr><td><i> type </i></td><td> optional </td><td> The type may be <b>short</b><sup>*</sup> or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
+<tr><td><i> type </i></td><td> optional </td><td> The type may be <b>short</b> (default) or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
 </table>
 
 Examples:
