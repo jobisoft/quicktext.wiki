@@ -6,5 +6,5 @@ Quicktext is a Thunderbird extension, which has been originally created by Emil 
 
 Volunteers will try to keep Quicktext going, but support will be limited. You may use the [issue section](https://github.com/thundernest/quicktext/issues) of this repository to report bugs, but do not expect fast responses. You may also discuss Quicktext related issues with other users at https://discourse.mozilla.org/c/thunderbird.
 
-Most documents in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
+Most documents and images in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
 
