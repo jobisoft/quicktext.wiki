@@ -1,5 +1,4 @@
 Introduction
-* [Project status](https://github.com/thundernest/quicktext/wiki)
 * [What is Quicktext?](What-is-Quicktext%3F)
 * [Known issues](Known-Issues)
 
