@@ -10,7 +10,7 @@ Once you have created a script with the name "TestScript" you can call it in one
 
 Quicktext scrips are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag.
 
-### Basic script
+### Example script
 
 A simplest script would be something like:
 
@@ -46,7 +46,7 @@ for (var i = 0; i < this.mVariables.length; i++)
 return vars.length;
 ```
 
-### Basic script using variables
+### Example script using variables
 
 Since you can use tags recursively, the above example script can be extended to:
 
