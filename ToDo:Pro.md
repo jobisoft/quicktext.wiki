@@ -1,8 +1,5 @@
 Import/Export, Import on Startup
-=> Unknown, not tested yet
+=> imported scripts can be edited, wrong!
 
 CURSOR
 => Just does not work, no error
-
-Open Homepage
-=> broken in TB60?
