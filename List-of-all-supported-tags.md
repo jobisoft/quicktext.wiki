@@ -27,7 +27,7 @@ Gets the current clipboard.
 
 `[[COUNTER]]`
 
-Is a counter that increase every time it gets inserted. Could be used to get unique numbers. It will return the same number, if used multiple times within the same template.
+Returns a counter that increase every time it gets inserted. Could be used to get unique numbers. It will return the same number, if used multiple times within the same template.
 
 ***
 
@@ -38,7 +38,7 @@ Is a counter that increase every time it gets inserted. Could be used to get uni
 Gets the current date.
 
 <table>
-<tr><td><i> type </i></td><td> optional </td><td> The type maybe <b>short</b><sup>*</sup> or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
+<tr><td><i> type </i></td><td> optional </td><td> The type may be <b>short</b><sup>*</sup> or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
 </table>
 
 Examples:
@@ -67,10 +67,13 @@ Examples:
 
 `[[FROM=type]]`
 
-Gets the value from the from-field.
+Gets the value from the from-field. First it tries to get the value from the address book. If that is not possible, it tries to parse the mail address.
 
-type	[required]	email, firstname, lastname, fullname, displayname, nickname, ...
-First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. In the latest version of Quicktext you can use any value that you find here. Just lowercase the property name.
+<table>
+<tr><td><i> type </i></td><td> [required] </td><td> The type may be <b>email</b>, <b>firstname</b>, <b>lastname</b>, <b>fullname</b>, <b>displayname</b>, <b>nickname</b>, ... </td></tr>
+</table>
+
+A full list of all allowed attributes can be found [here](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIAbCard).
 
 Examples:
 
@@ -80,20 +83,19 @@ Examples:
 
 ### INPUT
 
-`[[INPUT=name|type|default]]`
+`[[INPUT=name|type|options]]`
 
 Displays a prompt and you have fill in or choose a value.
 
-name	[required]	
-The name is showed in the prompt so you know what kind of value you should fill in.
-type	[optional]	text, select
-If you choose text you fill in the value and if you choose select you choose between predefined texts.
-default	[optional]	
-Don't need to be set if you use type text. But if you use type select its needs to be a ;-separated list.
+<table>
+<tr><td><i> name</i></td><td> [required] </td><td> The name is showed in the prompt so you know what kind of value you should fill in. </td></tr>
+<tr><td><i> type </i></td><td> [required] </td><td> If you choose <b>text</b> you will be prompted for the the value, if you choose <b>select</b> you can select one of the predefined options. </td></tr>
+<tr><td><i> options </i></td><td> [optional] </td><td> Does not need to be set if you use type <i>text</i>. But if you use type <i>select</i> its needs to be a semicolon-separated list.</td></tr>
+</table>
 
 Examples:
 
-`[[INPUT=freightnumber]]` `[[INPUT=title|select|Mr;Mrs;Ms]]`
+`[[INPUT=Age]]` `[[INPUT=Creditcard|select|Visa;Master Card;American Express]]`
 
 ***
 
@@ -103,9 +105,9 @@ Examples:
 
 Gets the attachments from the mail you are answering.
 
-separator	[optional]	
-If there is several attachments this string is used for separating them. Default is ", " and other example is "\n" or ",\n".
-
+<table>
+<tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Examples are ", "<sup>*</sup> or "\n" or ",\n".</td></tr>
+</table>
 Examples:
 
 `[[ORGATT]]` `[[ORGATT=\n]]`
