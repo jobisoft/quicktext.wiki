@@ -1,6 +1,5 @@
 Introduction
 * [What is Quicktext?](What-is-Quicktext%3F)
-* [Known issues](Known-Issues)
 
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
