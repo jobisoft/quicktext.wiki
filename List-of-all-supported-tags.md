@@ -142,8 +142,8 @@ The name of any of your scripts.
 ...		
 Depends if the scripts needs extra arguments or not.
 example:
-[[SCRIPT=myscript]]
-[[SCRIPT=myscript|myvar1|myvar2]]
+`[[SCRIPT=myscript]]`
+`[[SCRIPT=myscript|myvar1|myvar2]]`
 
 ***
 
