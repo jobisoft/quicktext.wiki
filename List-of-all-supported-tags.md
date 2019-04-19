@@ -38,7 +38,7 @@ Returns a counter that increase every time it gets inserted. Could be used to ge
 Gets the current date.
 
 <table>
-<tr><td><i> type </i></td><td> optional </td><td> The type may be <b>short</b> (default) or <b>long</b>. The actually inserted value depends on the language of your OS. </td></tr>
+<tr><td><i> type </i></td><td> optional </td><td> The type may be <b>short</b> (default), <b>long</b> or <b>monthname</b>. The actually inserted value depends on the language of your OS. </td></tr>
 </table>
 
 Examples:
