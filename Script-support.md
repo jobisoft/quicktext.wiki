@@ -8,11 +8,7 @@ Once you have created a script with the name "TestScript" you can call it in one
 [[SCRIPT=TestScript]]
 ```
 
-Quicktext scrips are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag.
-
-### Example script
-
-A simple script would be something like:
+Quicktext scrips are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag. A simple script would be something like:
 
 ```
 var date = new Date();
@@ -22,7 +18,7 @@ else
   return "Good afternoon";
 ```
 
-### Passing variables
+## Passing variables
 
 If you want to use variables, you can call your script with 
 
@@ -64,9 +60,9 @@ Call it in your script like so:
 [[SCRIPT=TestScript|[[TO=firstname]]]]
 ```
 
-### Advanced usage
+## Advanced usage
 
-You can also get all the values that you would get by using the tags. There are two types of functions that you can use: 
+You can also access all the values that you would get by using the tags. There are two types of functions that you can use: 
 
 ```
 this.mQuicktext.get_{tagname}(); 
@@ -78,7 +74,7 @@ and
 this.mQuicktext.process_{tagname}(); 
 ```
 
-with the tagname in lowercase. The get-function is what Quicktext uses to process the tags so the tag needs the same variables as the tag do. It takes an array of variables. So for a tag like [[TO=firstname]] you would get the same value in a script by calling:
+with the tagname in lowercase. The get-function is what Quicktext uses to process the tags so the function needs the same variables as the tag does. It takes an array of variables, so for a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
 let firstname = this.mQuicktext.get_to(["firstname"]);
