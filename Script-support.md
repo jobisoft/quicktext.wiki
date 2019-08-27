@@ -8,7 +8,7 @@ Once you have created a script with the name "TestScript" you can call it in one
 [[SCRIPT=TestScript]]
 ```
 
-Quicktext scrips are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag. A simple script would be something like:
+Quicktext scripts are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag. A simple script would be something like:
 
 ```
 var date = new Date();
