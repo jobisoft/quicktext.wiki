@@ -81,6 +81,22 @@ Examples:
 
 ***
 
+### HEADER
+
+`[[HEADER=name|value]]`
+
+Adds a header to the mail. Currently supported are
+* to
+* cc
+* bcc
+* reply-to
+
+Examples:
+
+`[[HEADER=bcc|user@inter.net]]`
+
+***
+
 ### INPUT
 
 `[[INPUT=name|type|options]]`
