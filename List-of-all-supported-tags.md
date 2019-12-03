@@ -149,6 +149,14 @@ Examples:
 
 ***
 
+### SELECTION
+
+`[[SELECTION]]`
+
+Gets the selected text before a template is being added (and replacing that selected text).
+
+***
+
 ### SUBJECT
 
 `[[SUBJECT]]`
