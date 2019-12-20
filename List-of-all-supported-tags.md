@@ -97,6 +97,22 @@ Examples:
 
 ***
 
+### IMAGE
+
+`[[IMAGE=path]]`
+
+Gets the content of a local image file and encodes it to be used as the value of an attribute `src` of an html `img` tag. If you want an image file to be added as an attachment use the attachment field in the Quicktext settings window.
+
+<table>
+<tr><td><i> path </i></td><td> [required] </td><td> The path to the local image file. </td></tr>
+</table>
+
+Examples:
+
+`<img src="[[IMAGE=C:\picture.png]]" alt="An inline image">`
+
+***
+
 ### INPUT
 
 `[[INPUT=name|type|options]]`
