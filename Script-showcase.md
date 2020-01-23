@@ -32,8 +32,8 @@ if(typeof data['nickname'] != 'undefined') {
 
 ## Usage:
 
-Assuming you want to write a letter to your good friends Samuel (nickname Sam) and David (no nickname).
+Assuming you want to write an email to your good friends Samuel (nickname Sam) and David (no nickname).
 
-Using the normal template `Hello [[TO=firstname|, hello ]],` would resolve to `Hello Samuel, hello David,`
+Using the normal template `Hello [[TO=firstname|, hello ]],` would resolve to: `Hello Samuel, hello David,`
 
-Using the script template `Hello [[SCRIPT=TOnickname|, hello ]],` would resolve to `Hello Sam, hello David,`
+Using the script template `Hello [[SCRIPT=TOnickname|, hello ]],` would resolve to: `Hello Sam, hello David,`
