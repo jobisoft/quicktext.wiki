@@ -6,7 +6,7 @@ Getting started
 * [List of all supported tags](List-of-all-supported-tags)
 * [Script support](Script-support)
 * [Script showcase](Script-showcase)
-  * [ToNickname](Script:-ToNickname)
+  * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
