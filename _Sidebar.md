@@ -5,7 +5,7 @@ Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
 * [List of all supported tags](List-of-all-supported-tags)
 * [Script support](Script-support)
-* [Script showcase](Script-showcase)
+* [Community scripts](Community-Scripts)
   * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
 * [Sharing templates](Sharing-templates)
 
