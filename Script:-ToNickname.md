@@ -1,7 +1,6 @@
-# About
 This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined.
 
-# Script
+## Script
 
 ```javascript
 var data = this.mQuicktext.process_to(mVariables);
@@ -22,7 +21,7 @@ if(typeof data['nickname'] != 'undefined') {
 } else return "";
 ```
 
-# Usage
+## Usage
 
 Assuming you want to write an email to your good friends Samuel (nickname _Sam_) and David (no nickname).
 
