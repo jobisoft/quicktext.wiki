@@ -1,4 +1,5 @@
 A growing collection of useful Quicktext scripts, feel free to contribute.
 
-##[ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
+[ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
+
 This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined.
