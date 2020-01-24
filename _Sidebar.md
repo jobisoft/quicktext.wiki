@@ -6,7 +6,7 @@ Getting started
 * [List of all supported tags](List-of-all-supported-tags)
 * [Script support](Script-support)
 * [Script showcase](Script-showcase)
-  * [ToNickname](Script-showcase)
+  * [ToNickname](Script:-ToNickname)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
