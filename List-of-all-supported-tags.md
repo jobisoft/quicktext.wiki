@@ -177,10 +177,10 @@ Examples:
 
 Runs a userscript with the specified name.
 
-name	[required]	
-The name of any of your scripts.
-...		
-Depends if the scripts needs extra arguments or not.
+<table>
+<tr><td><i> name </i></td><td> [required] </td><td> The name of any of your scripts. </td></tr>
+<tr><td><i> variables </i></td><td> [optional] </td><td> Any other variable is passed to the script. </td></tr>
+</table>
 
 Examples:
 
