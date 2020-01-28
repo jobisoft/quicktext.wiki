@@ -160,10 +160,10 @@ Examples:
 
 Gets the headers from the mail you are answering.
 
-type	[required]	
-Which header you want. For example "to" or "reply-to".
-separator	[optional]	
-If there are several headers of the type you chose, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n".
+<table>
+<tr><td><i> type </i></td><td> required </td><td> Which header you want. For example "to" or "reply-to". </td></tr>
+<tr><td><i> separator </i></td><td> optional </td><td> If there are several headers of the type you chose, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
+</table>
 
 Examples:
 
@@ -179,7 +179,7 @@ Runs a userscript with the specified name.
 
 <table>
 <tr><td><i> name </i></td><td> [required] </td><td> The name of any of your scripts. </td></tr>
-<tr><td><i> variables </i></td><td> [optional] </td><td> Any other variable is passed to the script. </td></tr>
+<tr><td><i> ... </i></td><td> [optional] </td><td> Any other variable is passed to the script. </td></tr>
 </table>
 
 Examples:
@@ -211,10 +211,10 @@ Gets the subject.
 
 Inserts another template.
 
-group	[required]	
-The name of the group that the text is in.
-name	[required]	
-The name of the text you want to insert
+<table>
+<tr><td><i> group </i></td><td> required </td><td> The name of the group that the text is in.</td></tr>
+<tr><td><i> name </i></td><td> required </td><td> The name of the text you want to insert.</td></tr>
+</table>
 
 Examples:
 
@@ -226,10 +226,11 @@ Examples:
 
 `[[TIME=type]]`
 
-Gets the time.
+Gets the current time.
 
-type	[optional]	noseconds, seconds
-Noseconds: 11:37. Seconds: 11:37:54.
+<table>
+<tr><td><i> type </i></td><td> [optional] </td><td> noseconds, seconds (noseconds: 11:37. seconds: 11:37:54.)</td></tr>
+</table>
 
 Examples:
 
@@ -243,10 +244,12 @@ Examples:
 
 Gets the value from the to-field.
 
-type	[required]	email, firstname, lastname, fullname, displayname, nickname, ...
-First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. In the latest version of Quicktext you can use any value that you find here. Just lowercase the property name.
-separator	[optional]	
-If there is several recipient this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n".
+<table>
+<tr><td><i> type </i></td><td> required </td><td> email, firstname, lastname, fullname, displayname, nickname, ... </td></tr>
+<tr><td><i> separator </i></td><td> optional </td><td> If there is several recipient this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
+</table>
+
+First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. 
 
 Examples:
 
