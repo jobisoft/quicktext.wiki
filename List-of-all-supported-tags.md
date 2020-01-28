@@ -263,10 +263,10 @@ Examples:
 
 Makes a POST, GET or OPTIONS call to the specified url and insert the text that is returned.
 
-url	[required]	
-The url that you want the call to be made to.
-data	[optional]	att, clipboard, counter, date, from, orgatt, orgheader, subject, time, to, version
-This specifies what values that is POSTed to the url
+<table>
+<tr><td><i> url	</i></td><td> required </td><td> The url that you want the call to be made to. </td></tr>
+<tr><td><i> data </i></td><td> optional </td><td> Specifies what values are POSTed to the url: att, clipboard, counter, date, from, orgatt, orgheader, subject, time, to, version </td></tr>
+</table>
 
 Examples:
 
@@ -280,8 +280,10 @@ Examples:
 
 Gets the version of Thunderbird you are using.
 
-type	[optional]	full, number
-Full: Thunderbird 1.5.0.4. Number: 1.5.0.4.
+<table>
+<tr><td><i> type </i></td><td> optional </td><td> full, number (full: Thunderbird 1.5.0.4. number: 1.5.0.4.
+)</td></tr>
+</table>
 
 Examples:
 
