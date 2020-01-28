@@ -31,6 +31,14 @@ Returns a counter that increase every time it gets inserted. Could be used to ge
 
 ***
 
+### CURSOR
+
+`[[CURSOR]]`
+
+Place the cursor at this location after inserting template.
+
+***
+
 ### DATE
 
 `[[DATE=type]]`
