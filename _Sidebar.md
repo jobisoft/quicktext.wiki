@@ -7,6 +7,7 @@ Getting started
 * [Script support](Script-support)
 * [Community scripts](Community-scripts)
   * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
+  * [SetSubject](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
