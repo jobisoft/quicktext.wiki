@@ -1,6 +1,4 @@
-
-
-This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined.
+Set subject dynamically, for example based on the current subject or any other Quicktext variable.
 
 ## Script
 
@@ -14,16 +12,8 @@ if (this.mWindow.document.getElementById('msgSubject')) {
 
 ## Usage
 
-Assuming you want to write an email to your good friends Samuel (nickname _Sam_) and David (no nickname).
-
-Using this script in your template: 
+Adding "RE: " to the current Subject:
 
 ```
-Hello [[SCRIPT=ToNickname|, hello ]],
-```
-
-would resolve to: 
-
-```
-Hello Sam, hello David,
+[[SCRIPT=setSubject|RE: [[SUBJECT]]]]
 ```
