@@ -15,5 +15,5 @@ if (this.mWindow.document.getElementById('msgSubject')) {
 Adding "RE: " to the current subject:
 
 ```
-[[SCRIPT=setSubject|RE: [[SUBJECT]]]]
+[[SCRIPT=SetSubject|RE: [[SUBJECT]]]]
 ```
