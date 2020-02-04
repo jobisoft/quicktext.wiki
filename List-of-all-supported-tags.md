@@ -240,20 +240,21 @@ Examples:
 
 ### TO
 
-`[[TO=type|separator]]`
+`[[TO=type|separator|last separator]]`
 
 Gets the value from the to-field.
 
 <table>
 <tr><td><i> type </i></td><td> required </td><td> email, firstname, lastname, fullname, displayname, nickname, ... </td></tr>
-<tr><td><i> separator </i></td><td> optional </td><td> If there is several recipient this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
+<tr><td><i> separator </i></td><td> optional </td><td> If there are several recipients this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
+<tr><td><i> last separator </i></td><td> optional </td><td> If there are several recipients this string is used to separate the last two recipients. Default is the same as <i>separator</i>. Other examples are " & " or " and ". </td></tr>
 </table>
 
 First it tries to get the values from the adressbook. If that not is possible it tries to parse the mailaddress. 
 
 Examples:
 
-`[[TO=firstname]]` `[[TO=fullname|,\n]]`
+`[[TO=firstname]]` `[[TO=fullname|,\n]]` `[[TO=firstname|, | & ]]`
 
 ***
 
