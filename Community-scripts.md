@@ -5,3 +5,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 ### SetSubject
 [Set subject dynamically.](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
+
+### GoodMorning
+[This script creates a dynamic greeting depending on the current time.](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
+
+### CustomForwardHeader
+[This script creates a custom forward header using the information of the forwarded or replied mail.](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
