@@ -8,6 +8,8 @@ Getting started
 * [Community scripts](Community-scripts)
   * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
   * [SetSubject](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
+  * [GoodMorning](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
+  * [CustomForwardHeader](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
