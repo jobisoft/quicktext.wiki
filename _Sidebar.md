@@ -6,6 +6,7 @@ Getting started
 * [List of all supported tags](List-of-all-supported-tags)
 * [Script support](Script-support)
 * [Community scripts](Community-scripts)
+  * [CleanSubject](https://github.com/thundernest/quicktext/wiki/Script:-CleanSubject)
   * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
   * [SetSubject](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
   * [GoodMorning](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
