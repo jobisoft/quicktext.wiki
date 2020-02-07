@@ -13,7 +13,7 @@ let options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric',
 
 return "----- Original message -----\n" +
     "Subject: " + originalSubject + "\n" +
-    "Date: " + originalDate.toLocaleDateString('en-EN', options) +"\n" +
+    "Date: " + originalDate.toLocaleDateString(undefined, options) +"\n" + // undefined instead of "en-EN" or "de-DE" should use the users language by default
     "From: " + originalFrom + "\n" +
     "To: " + originalTo + "\n";
 ```
