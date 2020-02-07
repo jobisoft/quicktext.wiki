@@ -7,6 +7,7 @@ Getting started
 * [Script support](Script-support)
 * [Community scripts](Community-scripts)
   * [CleanSubject](https://github.com/thundernest/quicktext/wiki/Script:-CleanSubject)
+  * [DateOffset](https://github.com/thundernest/quicktext/wiki/Script:-DateOffset)
   * [ToNickname](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
   * [SetSubject](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
   * [GoodMorning](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
