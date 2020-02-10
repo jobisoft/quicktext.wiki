@@ -59,7 +59,7 @@ Examples:
 
 `[[FILE=path]]`
 
-Gets the content of a local plain text file. For remote files use URL and if you want a file to be added as an attachment use the attachment field in the Quicktext settings window.
+Gets the content of a local plain text file (UTF8 encoded). For remote files use URL and if you want a file to be added as an attachment use the attachment field in the Quicktext settings window.
 
 <table>
 <tr><td><i> path </i></td><td> [required] </td><td> The path to the local file. </td></tr>
