@@ -2,4 +2,4 @@
 
 2. Restart Thunderbird to finish the installation. 
 
-3. Now we want to setup Quicktext so we can use it. To do that we need the Quicktext settings window and we open that by choosing _Addons_ -> _Quicktext_ from the Thunderbird application menu. You can also reach it from the compose window menu bar choosing _Tools_ -> _Quicktext_ if the menu bar is enabled.
+3. Now you need to setup Quicktext to be able to use it: Open the Quicktext settings window by choosing _Addons_ -> _Quicktext_ from the Thunderbird application menu. You can also reach it from the compose window menu bar choosing _Tools_ -> _Quicktext_ if the menu bar is enabled.
