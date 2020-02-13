@@ -17,3 +17,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 ### CustomForwardHeader
 [This script creates a custom forward header using the information of the forwarded or replied mail.](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
+
+### CaseNumer
+[This script creates a custom subject prefix using current date and time as a case reference number.]
+(https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber)
