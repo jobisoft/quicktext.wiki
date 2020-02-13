@@ -20,7 +20,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader">CustomForwardHeader</a>
 </td><td> Creates a custom forward header using the information of the forwarded or replied mail. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CaseNumer">CaseNumer</a>
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber">CaseNumber</a>
 </td><td> Creates a custom subject prefix using current date and time as a case reference number. </td></tr>
 
 </table>
