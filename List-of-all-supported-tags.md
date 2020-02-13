@@ -107,17 +107,18 @@ Examples:
 
 ### IMAGE
 
-`[[IMAGE=path]]`
+`[[IMAGE=path|type]]`
 
-Gets the content of a local image file and encodes it to be used as the value of an attribute `src` of an html `img` tag. If you want an image file to be added as an attachment use the attachment field in the Quicktext settings window.
+Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. If you want an image file to be added as an attachment use the attachment field in the Quicktext settings window.
 
 <table>
 <tr><td><i> path </i></td><td> [required] </td><td> The path to the local image file. </td></tr>
+<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>tag</b> (default) provides the whole html <code>img</code> tag and <b>src</b> provides only the attribute <code>src</code> of the html <code>img</code> tag. (For example to specify the attribute <code>alt</code> with an alternative text.) </td></tr>
 </table>
 
 Examples:
 
-`<img src="[[IMAGE=C:\picture.png]]" alt="An inline image">`
+`[[IMAGE=C:\picture.png]]` `<img src="[[IMAGE=C:\picture.png|src]]" alt="Cats">`
 
 ***
 
