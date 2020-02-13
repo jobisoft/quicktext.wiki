@@ -1,22 +1,26 @@
 A growing collection of useful Quicktext scripts, feel free to contribute.
 
-### CleanSubject
-[Cleans the subject from multiple occurrences of subject prefixes such as "Fwd: Re:" or similar variants that were added in a conversation.](https://github.com/thundernest/quicktext/wiki/Script:-CleanSubject)
+<table>
 
-### DateOffset
-[Gets the current date with an offset.](https://github.com/thundernest/quicktext/wiki/Script:-DateOffset)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CleanSubject">CleanSubject</a>
+</td><td> Cleans the subject from multiple occurrences of subject prefixes such as "Fwd: Re:" or similar variants that were added in a conversation. </td></tr>
 
-### ToNickname
-[This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined.](https://github.com/thundernest/quicktext/wiki/Script:-ToNickname)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-DateOffset">DateOffset</a>
+</td><td> Gets the current date with an offset. </td></tr>
 
-### SetSubject
-[Set subject dynamically.](https://github.com/thundernest/quicktext/wiki/Script:-SetSubject)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-ToNickname">ToNickname</a>
+</td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
-### GoodMorning
-[This script creates a dynamic greeting depending on the current time.](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SetSubject">SetSubject</a>
+</td><td> Set subject dynamically. </td></tr>
 
-### CustomForwardHeader
-[This script creates a custom forward header using the information of the forwarded or replied mail.](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
+</td><td> Creates a dynamic greeting depending on the current time. </td></tr>
 
-### CaseNumer
-[This script creates a custom subject prefix using current date and time as a case reference number.](https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber)
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader">CustomForwardHeader</a>
+</td><td> Creates a custom forward header using the information of the forwarded or replied mail. </td></tr>
+
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CaseNumer">CaseNumer</a>
+</td><td> Creates a custom subject prefix using current date and time as a case reference number. </td></tr>
+
+</table>
