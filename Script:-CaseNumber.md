@@ -31,7 +31,7 @@ if (subjectField)
   subjectField.value = newSubject;
 }
 
-return "Referenznummer: " + caseID + "\n";
+return "Reference number: " + caseID + "\n";
 ```
 
 ## Usage
