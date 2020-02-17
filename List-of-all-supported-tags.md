@@ -267,12 +267,12 @@ Makes a POST, GET or OPTIONS call to the specified url and insert the text that 
 
 <table>
 <tr><td><i> url	</i></td><td> required </td><td> The url that you want the call to be made to. </td></tr>
-<tr><td><i> data </i></td><td> optional </td><td> Specifies what values are POSTed to the url: att, clipboard, counter, date, from, orgatt, orgheader, subject, time, to, version </td></tr>
+<tr><td><i> data </i></td><td> optional </td><td> Specifies what values are POSTed to the url: att, clipboard, counter, date, from, orgatt, orgheader, subject, time, to, version. Alternatively you can change the method by specifying <i>get</i> or <i>options</i>. </td></tr>
 </table>
 
 Examples:
 
-`[[URL=http://example.com]]` `[[URL=http://example.com|to;from]]`
+`[[URL=http://example.com]]` `[[URL=http://example.com|to;from]]` `[[URL=http://example.com?parameter=value|get]]`
 
 ***
 
