@@ -23,7 +23,7 @@ while(previousLength != subject.length) { // repeat the process if something get
   subject = subject.replace(/^(fwd: |fw: |wg: |wt: |wtrlt: )/i, "");    // replace "Fwd: ", "Fw: ", "Wg: ", "Wt: ", "Wtrlt: "
   subject = subject.replace(/^(Re-\d: |Re\[\d\]: )/i, "");              // replace "Re-1: ", "Re-2: ", "Re[1]: ", "Re[2]: "
   subject = subject.replace(/^(\*\*\*\*SPAM\*\*\*\* |\[SPAM\] )/i, ""); // replace "****Spam**** ", "[Spam] "
-  subject = subject.replace(/^(Automatische Antwort: )/i,"");           // replace "Automatische Antwort: "
+  subject = subject.replace(/^(Automatische Antwort: )/i, "");          // replace "Automatische Antwort: "
   subject = subject.trim();
 }
 
