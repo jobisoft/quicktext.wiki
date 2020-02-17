@@ -273,6 +273,7 @@ Makes a POST, GET or OPTIONS call to the specified url and insert the text that 
 Examples:
 
 `[[URL=http://example.com]]` `[[URL=http://example.com|to;from]]` 
+
 `[[URL=http://example.com?parameter=value|get]]`
 
 ***
