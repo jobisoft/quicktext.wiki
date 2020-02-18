@@ -14,7 +14,7 @@ Getting started
   * [CustomForwardHeader](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
   * [CaseNumber](https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber)
   * [GetMailBody](https://github.com/thundernest/quicktext/wiki/Script:-GetMailBody)
-  * [SchleuderResent](https://github.com/thundernest/quicktext/wiki/Script:-SchleuderResent)
+  * [SchleuderResend](https://github.com/thundernest/quicktext/wiki/Script:-SchleuderResent)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
