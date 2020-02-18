@@ -31,7 +31,7 @@ for (elem in headerLines) {
    emails = emails.map(sanitizeMail)
 
    for (email in emails) { 
-       resentEmails.push("x-resent: ".concat(emails[email]))
+       resentEmails.push("x-resend: ".concat(emails[email]))
    }
 }
 return resentEmails.join("\n")
@@ -64,9 +64,9 @@ On 18/02/2020 11:15, Toto Bar wrote:
 If you execute the script, it will return:
 
 ```
-x-resent: tutu.toto@bar.org
-x-resent: tutu.toto-crypted@bar.org
-x-resent: toto.bar@tld.org
-x-resent: contact@foebar.org
+x-resend: tutu.toto@bar.org
+x-resend: tutu.toto-crypted@bar.org
+x-resend: toto.bar@tld.org
+x-resend: contact@foebar.org
 
 ```
