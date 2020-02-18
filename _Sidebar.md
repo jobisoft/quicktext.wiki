@@ -13,6 +13,7 @@ Getting started
   * [GoodMorning](https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning)
   * [CustomForwardHeader](https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader)
   * [CaseNumber](https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber)
+  * [GetMailBody](https://github.com/thundernest/quicktext/wiki/Script:-GetMailBody)
 * [Sharing templates](Sharing-templates)
 
 F.A.Q.
