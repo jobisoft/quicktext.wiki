@@ -23,4 +23,10 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber">CaseNumber</a>
 </td><td> Creates a custom subject prefix using current date and time as a case reference number. </td></tr>
 
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-GetMailBody">GetMailBody</a>
+</td><td> Retreive the text of the body of the mail. </td></tr>
+
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SchleuderResent">SchleuderResent</a>
+</td><td> Creates all the `x-resent: email@email.tld` based on the body of the mail. </td></tr>
+
 </table>
