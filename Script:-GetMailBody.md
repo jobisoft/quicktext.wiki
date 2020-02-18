@@ -20,4 +20,4 @@ text = this.mQuicktext.get_script(["GetMailBody"])
 //process the text string as you wish
 ```
 
-An example for use with schleuder mailing list is explain here: [TODO].
+An example for use with schleuder mailing list is explain here: https://github.com/thundernest/quicktext/wiki/Script:-SchleuderResent.
