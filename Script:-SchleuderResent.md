@@ -40,3 +40,33 @@ function sanitizeMail(value) {
    return value.replace(/</g, '').replace(/>/g, '').replace(/"/g,'')
 }
 ```
+
+## Example
+
+Let's say you want to answer this email:
+
+```
+On 18/02/2020 11:15, Toto Bar wrote:
+> From: Toto Bar <toto.bar@tld.org>
+> To: contact@foebar.org
+> Cc:
+> Date: Sun, 01 Sep 2019 16:12:03 +0200
+> Sig: Good signature from XAEAOFJU24 Toto Bar <toto.bar@tld.org>
+> Enc: Encrypted
+> Resent: Unencrypted to tutu.toto@bar.org
+> Resent: Encrypted to tutu.toto-crypted@bar.org
+> 
+> 
+> Real Body Blabla
+> 
+```
+
+If you execute the script, it will return:
+
+```
+x-resent: tutu.toto@bar.org
+x-resent: tutu.toto-crypted@bar.org
+x-resent: toto.bar@tld.org
+x-resent: contact@foebar.org
+
+```
