@@ -1,4 +1,4 @@
-If you are working with schleuder mailing list, it's sometime when answering people to re-add all the `x-resent: email@domain.tld`.
+If you are working with [schleuder mailing list](https://schleuder.org/), it's sometime painful when answering peoples to re-add manually all the `x-resent: email@domain.tld`.
 
 ## Script
 
