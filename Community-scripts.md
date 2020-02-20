@@ -26,6 +26,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SetSubject">SetSubject</a>
 </td><td> Set subject dynamically. </td></tr>
 
+<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SignaturebyFrom">SignaturebyFrom</a>
+</td><td> Insert a signature depending on sending e-mailaddress. </td></tr>
+
 <tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-ToNickname">ToNickname</a>
 </td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
