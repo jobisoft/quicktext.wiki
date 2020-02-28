@@ -6,3 +6,4 @@ Volunteers will try to keep Quicktext going, but support will be limited. You ma
 
 Most documents and images in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
 
+**The latest release and a change log can be found on [addons.thunderbird.net](https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/versions/)**.
