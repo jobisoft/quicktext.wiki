@@ -4,6 +4,6 @@ Welcome to the Quicktext wiki!
 
 I will try to keep Quicktext going, but support will be limited. You may use the [issue section](https://github.com/jobisoft/quicktext/issues) of this repository to report bugs. You may also discuss Quicktext related issues with other users at https://discourse.mozilla.org/c/thunderbird.
 
-More information and usage descriptions can be found in the [wiki](https://github.com/jobisoft/quicktext/wiki) of this repository.
+Most documents and images in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
 
 **The latest release and a change log can be found on [addons.thunderbird.net](https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/versions/)**.
