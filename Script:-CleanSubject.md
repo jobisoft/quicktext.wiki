@@ -19,11 +19,13 @@ let previousLength = 0;
 while(previousLength != subject.length) { // repeat the process if something gets shortened
   previousLength = subject.length;
 
-  subject = subject.replace(/^(re: |r: |aw: |antw: |antwort: )/i, "");  // replace "Re: ", "R: ", "Aw: ", "Antw: ", "Antwort: "
-  subject = subject.replace(/^(fwd: |fw: |wg: |wt: |wtrlt: )/i, "");    // replace "Fwd: ", "Fw: ", "Wg: ", "Wt: ", "Wtrlt: "
-  subject = subject.replace(/^(Re-\d: |Re\[\d\]: )/i, "");              // replace "Re-1: ", "Re-2: ", "Re[1]: ", "Re[2]: "
-  subject = subject.replace(/^(\*\*\*\*SPAM\*\*\*\* |\[SPAM\] )/i, ""); // replace "****Spam**** ", "[Spam] "
-  subject = subject.replace(/^(Automatische Antwort: )/i, "");          // replace "Automatische Antwort: "
+  subject = subject.replace(/^(re:\s|r:\s|aw:\s|antw:\s|antwort:\s)/i, ""); // replace "Re: ", "R: ", "Aw: ", "Antw: ", "Antwort: "
+  subject = subject.replace(/^(fwd:\s|fw:\s|wg:\s|wt:\s|wtrlt:\s)/i, "");   // replace "Fwd: ", "Fw: ", "Wg: ", "Wt: ", "Wtrlt: "
+  subject = subject.replace(/^(Re-\d:\s|Re\[\d\]:\s)/i, "");                // replace "Re-1: ", "Re-2: ", "Re[1]: ", "Re[2]: "
+  subject = subject.replace(/^(\*\*\*\*SPAM\*\*\*\*\s|\[SPAM\]\s)/i, "");   // replace "****Spam**** ", "[Spam] "
+  subject = subject.replace(/^(Automatische Antwort:\s)/i, "");             // replace "Automatische Antwort: "
+  subject = subject.replace(/^(\[Extern]\s-\s)/i,"");                       // replace "[Extern] - "
+  subject = subject.replace(/^(\[Probable Suspicious URLs\]\s)/i,"");       // replace "[Probable Suspicious URLs] "
   subject = subject.trim();
 }
 
