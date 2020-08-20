@@ -24,7 +24,7 @@ while(previousLength != subject.length) { // repeat the process if something get
   subject = subject.replace(/^(Re-\d:\s|Re\[\d\]:\s)/i, "");                // replace "Re-1: ", "Re-2: ", "Re[1]: ", "Re[2]: "
   subject = subject.replace(/^(\*\*\*\*SPAM\*\*\*\*\s|\[SPAM\]\s)/i, "");   // replace "****Spam**** ", "[Spam] "
   subject = subject.replace(/^(Automatische Antwort:\s)/i, "");             // replace "Automatische Antwort: "
-  subject = subject.replace(/^(\[Extern]\s-\s)/i,"");                       // replace "[Extern] - "
+  subject = subject.replace(/^(\[Extern]\s|\[Extern]\s-\s)/i,"");           // replace "[Extern] ", "[Extern] - "
   subject = subject.replace(/^(\[Probable Suspicious URLs\]\s)/i,"");       // replace "[Probable Suspicious URLs] "
   subject = subject.trim();
 }
