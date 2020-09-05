@@ -5,7 +5,7 @@ Sometimes, you want to perform action based on some item(s) present(s) in the bo
 `GetMailBody`
 ```javascript
 var editor = this.mWindow.gMsgCompose.editor;
-var text = editor.outputToString('text/plain', 0)
+var text = editor.outputToString('text/plain', 0) // use 'text/html' to get formatted content
 return text
 ```
 
