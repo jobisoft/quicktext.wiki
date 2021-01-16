@@ -6,7 +6,7 @@
 
 ### Configuration
 
-3. Now you need to setup Quicktext to be able to use it: Open the Quicktext settings window by clciking on the Quickttext Icon in the main Thunderbird window or in the message compose window:
+3. Now you need to set up Quicktext to be able to use it: Open the Quicktext settings window by clicking on the Quicktext Icon in the main Thunderbird window or in the message compose window:
 
 <p align="center">
  <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/quicktext-settings.png">
