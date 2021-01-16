@@ -6,7 +6,9 @@
 
 ### Configuration
 
-3. Now you need to setup Quicktext to be able to use it: Open the Quicktext settings window by choosing _Add-ons_ -> _Quicktext_ from the Thunderbird application menu. You can also reach it from the compose window menu bar choosing _Tools_ -> _Quicktext_ if the menu bar is enabled.
+3. Now you need to setup Quicktext to be able to use it: Open the Quicktext settings window by clciking on the Quickttext Icon in the main Thunderbird window or in the message compose window:
+
+![](https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/quicktext-settings.png)
 
 4. Navigate to the page _Templates_ and create your first template by creating a group and a template in it.
 
