@@ -32,4 +32,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-ToNickname">ToNickname</a>
 </td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/TemplateByType">TemplateByType</a>
+</td><td> This template enables you to apply personalized greetings plus name (nickname) and signatures depending if the mail is new or Re/Fwd. </td></tr>
+
 </table>
