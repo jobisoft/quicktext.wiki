@@ -63,7 +63,7 @@ Gets the content of a local plain text file (UTF8 encoded). For remote files use
 
 <table>
 <tr><td><i> path </i></td><td> [required] </td><td> The path to the local file. </td></tr>
-<tr><td><i> options</i></td><td> [optional] </td><td> Comma separated list of options. Supported options: <ul><li>strip_comments - Remove HTML comments from file before inserting it</li></ul></td></tr>
+<tr><td><i> options</i></td><td> [optional] </td><td> Comma separated list of options. Supported options: <ul><li>strip_html_comments - Remove HTML comments from file before inserting it</li></ul></td></tr>
 </table>
 
 Examples:
