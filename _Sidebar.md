@@ -10,3 +10,4 @@ Getting started
 
 F.A.Q.
 * [What about Quicktext Pro?](What-about-Quicktext-Pro%3F)
+* [Troubleshooting](Troubleshooting)
