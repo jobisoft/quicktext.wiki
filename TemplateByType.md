@@ -64,11 +64,11 @@ return "FYI"+
 
 **Usage**
 -
-It uses ClearSubject as main template and adds another comunity scripts such as "GetMailBody"(embebed), "GoodMorning" and "ToNickname"(you need to have them).
+It uses ClearSubject as main template and adds another community scripts such as "GetMailBody"(embebed), "GoodMorning" and "ToNickname"(you need to have them).
 
-You can call it right before start or even after writting the response mail. In the last case, jsut make sure to select your written text for it to be inserted in the template.(see examples below)
+You can call it right before start or even after writing the response mail. In the last case, just make sure to select your written text for it to be inserted in the template.(see examples below)
 
-I have a full html signature (signature) and a small one (response) as template that will be aplied depending of email type.
+I have a full html signature (signature) and a small one (response) as template that will be applied depending on the email type.
 This template code will be :``[[CURSOR]][[FILE=C:\response.html]]``
 
 You need to modify the "GoodMorning" script code to add the "ToNickname" one so that the name or nickname is inside that greeting
@@ -95,7 +95,7 @@ Good Morning Tom,
 full signature
 ```
 
-**Re: mail** with anwser written before aplying template at 9pm. Make sure to select text (ex: will be there by 3pm)
+**Re: mail** with answer written before applying the template at 9pm. Make sure to select text (ex: will be there by 3pm)
 ```
 Good night Tom,
 
@@ -112,4 +112,3 @@ FYI
 
 small signature
 ```
-
