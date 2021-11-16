@@ -3,7 +3,7 @@ This template enables you to apply personalized greetings plus name (nickname) a
 
 **Script**
 -
-```
+```js
 // get subject from email if possible
 if(!this.mWindow.document.getElementById('msgSubject')) return "";
 let subject = this.mWindow.document.getElementById('msgSubject').value;
