@@ -4,7 +4,7 @@ Quicktext is an extension for Thunderbird that lets you create templates that ca
 
 For example, you can use variables like `[[TO=firstname]]` to personalize your emails. You can also specify the subject and which attachments to add when creating a template for your email.
 
-If you want to stylize (e.g. **bold**) the text make sure you insert as HTML and use the corresponding HTML tag (e.g. <strong>bold</strong>).
+If you want to stylize (e.g. **bold**) the text make sure you insert as HTML and use the corresponding HTML tag (e.g. ``<strong>bold</strong>``).
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/settings.png">
