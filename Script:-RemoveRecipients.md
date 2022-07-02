@@ -1,6 +1,6 @@
 Remove recipients of the mail. A type could be specified to remove recipients from `to`, `cc`, `bcc`, `reply-to` or `all` areas.
 
-## Script
+## Script (Thunderbird 102 or newer)
 
 ```javascript
 let type = this.mVariables[0];
@@ -45,6 +45,38 @@ if(type == "reply-to" || type == "all") {
   //for (let pill of win.document.getElementById("replyAddrInput").closest(".address-container").querySelectorAll("mail-address-pill")) {
   //  pill.remove();
   //}
+}
+```
+
+## Script (Thunderbird 91 or older)
+
+```javascript
+let type = this.mVariables[0];
+
+var win = this.mWindow;
+
+if(type == "to" || type == "all") {
+  for (let pill of win.document.getElementById("toAddrInput").closest(".address-container").querySelectorAll("mail-address-pill")) {
+    pill.remove();
+  }
+}
+
+if(type == "cc" || type == "all") {
+  for (let pill of win.document.getElementById("ccAddrInput").closest(".address-container").querySelectorAll("mail-address-pill")) {
+    pill.remove();
+  }
+}
+
+if(type == "bcc" || type == "all") {
+  for (let pill of win.document.getElementById("bccAddrInput").closest(".address-container").querySelectorAll("mail-address-pill")) {
+    pill.remove();
+  }
+}
+
+if(type == "reply-to" || type == "all") {
+  for (let pill of win.document.getElementById("replyAddrInput").closest(".address-container").querySelectorAll("mail-address-pill")) {
+    pill.remove();
+  }
 }
 ```
 
