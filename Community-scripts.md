@@ -17,6 +17,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-DateOffset">DateOffset</a>
 </td><td> Gets the current date with an offset. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetLinepart">GetLinepart</a>
+</td><td> When replying to another mail, get lineparts of that other mail, for example fields of a form. </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetMailBody">GetMailBody</a>
 </td><td> Retrieve the text of the body of the mail. </td></tr>
 
