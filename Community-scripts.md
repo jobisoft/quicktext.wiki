@@ -2,6 +2,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 <table>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-AddRecipients">AddRecipients</a>
+</td><td> Add recipients to the mail. (similar to the HEADER-Tag) </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-CaseNumber">CaseNumber</a>
 </td><td> Creates a custom subject prefix using current date and time as a case reference number. </td></tr>
 
