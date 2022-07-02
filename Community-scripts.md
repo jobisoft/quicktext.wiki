@@ -2,34 +2,37 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 <table>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CaseNumber">CaseNumber</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-CaseNumber">CaseNumber</a>
 </td><td> Creates a custom subject prefix using current date and time as a case reference number. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CleanSubject">CleanSubject</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-CleanSubject">CleanSubject</a>
 </td><td> Cleans the subject from multiple occurrences of subject prefixes such as "Fwd: Re:" or similar variants that were added in a conversation. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-CustomForwardHeader">CustomForwardHeader</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-CustomForwardHeader">CustomForwardHeader</a>
 </td><td> Creates a custom forward header using the information of the forwarded or replied mail. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-DateOffset">DateOffset</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-DateOffset">DateOffset</a>
 </td><td> Gets the current date with an offset. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-GetMailBody">GetMailBody</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetMailBody">GetMailBody</a>
 </td><td> Retrieve the text of the body of the mail. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
 </td><td> Creates a dynamic greeting depending on the current time. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SchleuderResend">SchleuderResend</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-RemoveRecipients">RemoveRecipients</a>
+</td><td> Remove recipients of the mail. </td></tr>
+
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SchleuderResend">SchleuderResend</a>
 </td><td> Creates all the `x-resend: email@email.tld` based on the body of the mail. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SetSubject">SetSubject</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SetSubject">SetSubject</a>
 </td><td> Set subject dynamically. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-SignatureByFrom">SignatureByFrom</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SignatureByFrom">SignatureByFrom</a>
 </td><td> Insert a signature depending on sending e-mailaddress. </td></tr>
 
-<tr><td> <a href="https://github.com/thundernest/quicktext/wiki/Script:-ToNickname">ToNickname</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-ToNickname">ToNickname</a>
 </td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/TemplateByType">TemplateByType</a>
