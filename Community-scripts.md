@@ -29,6 +29,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
 </td><td> Creates a dynamic greeting depending on the current time. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-OpenComposeWindow">OpenComposeWindow</a>
+</td><td> Open a new compose window with a certain subject. </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-RemoveRecipients">RemoveRecipients</a>
 </td><td> Remove recipients of the mail. </td></tr>
 
