@@ -1,4 +1,4 @@
-This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined.
+This script allows to combine nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. There is a variant of this script called [ToFirstOrLastname](https://github.com/jobisoft/quicktext/wiki/Script:-ToFirstOrLastname).
 
 ## Script
 
