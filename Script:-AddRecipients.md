@@ -29,6 +29,31 @@ if(type == "reply-to") {
 }
 ```
 
+## Script (Thunderbird 91 and older)
+
+```javascript
+let type = this.mVariables[0];
+let adresses = this.mVariables[1].split(';');
+
+var win = this.mWindow;
+
+if(type == "to") {
+  win.awAddRecipientsArray("addr_to", adresses);
+}
+
+if(type == "cc") {
+  win.awAddRecipientsArray("addr_cc", adresses);
+}
+
+if(type == "bcc") {
+  win.awAddRecipientsArray("addr_bcc", adresses);
+}
+
+if(type == "reply-to") {
+  win.awAddRecipientsArray("addr_reply", adresses);
+}
+```
+
 ## Usage
 
 Add recipients to `to`:
