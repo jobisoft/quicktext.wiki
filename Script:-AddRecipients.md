@@ -1,6 +1,6 @@
 Add recipients to the mail. (similar to `[[HEADER|to|test@example.com]]`) A type could be specified to add recipients to the `to`, `cc`, `bcc`, `reply-to` area.
 
-## Script
+## Script (Thunderbird 102 or newer)
 
 ```javascript
 let type = this.mVariables[0];
