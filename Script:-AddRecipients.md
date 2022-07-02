@@ -29,7 +29,7 @@ if(type == "reply-to") {
 }
 ```
 
-## Script (Thunderbird 91 and older)
+## Script (Thunderbird 91 or older)
 
 ```javascript
 let type = this.mVariables[0];
