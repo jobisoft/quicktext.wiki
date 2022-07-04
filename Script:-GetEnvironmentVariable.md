@@ -1,4 +1,4 @@
-Get environment variable from the system. Possible variables are `USERNAME`, `COMPUTERNAME`, `HOMEPATH` and `TEMP`.
+Get environment variable from the operating system. It should return the value of any variable that is defined by the operating system. For example: `USERNAME`, `COMPUTERNAME`, `HOMEPATH`, `TEMP`, ...
 
 ## Script
 
@@ -41,7 +41,7 @@ Get environment variable `TEMP`:
 [[SCRIPT=GetEnvironmentVariable|TEMP]]
 ```
 
-## Script for subsequent variables
+## Script for variables, that depend upon the environment variables
 
 Scriptname: GetDocumentpath
 
@@ -55,7 +55,7 @@ if(computername == "computer2") documentpath = 'D:\Important\Documents\';
 return documentpath;
 ```
 
-## Usage for subsequent variables
+## Usage for variables, that depend upon the environment variables
 
 ```
 [[SCRIPT=GetDocumentpath]]
