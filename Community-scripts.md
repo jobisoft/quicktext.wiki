@@ -18,7 +18,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 </td><td> Gets the current date with an offset. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetEnvironmentVariable">GetEnvironmentVariable</a>
-</td><td> Get environment variable from the system. </td></tr>
+</td><td> Get environment variable from the operating system. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetLinepart">GetLinepart</a>
 </td><td> When replying to another mail, get lineparts of that other mail, for example fields of a form. </td></tr>
