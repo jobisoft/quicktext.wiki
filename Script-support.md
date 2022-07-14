@@ -87,3 +87,13 @@ this.mWindow.alert(JSON.stringify(this.mQuicktext.process_to()));
 ```
 
 Most process-functions don't need any variables but some do. You will have to try (we do not know).
+
+### Executing scripts
+
+It is also possible to execute another script by calling:
+
+```
+var output = await this.mQuicktext.get_script(["GetEnvironmentVariable", "COMPUTERNAME"])
+```
+
+`GetEnvironmentVariable` is the scriptname, `COMPUTERNAME` is the first parameter
