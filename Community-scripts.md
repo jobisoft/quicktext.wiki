@@ -44,6 +44,10 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SignatureByFrom">SignatureByFrom</a>
 </td><td> Insert a signature depending on sending e-mailaddress. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SpellChecker">SpellChecker</a>
+</td><td> Change spellchecker languages, get the currently active spellchecker language or get a list of all supported spellchecker languages. </td></tr>
+
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-ToFirstOrLastname">ToFirstOrLastname</a>
 </td><td> Combines firstname and lastname into one placeholder, using the lastname as fallback if the firstname is not defined. </td></tr>
 
