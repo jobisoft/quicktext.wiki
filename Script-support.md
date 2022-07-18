@@ -97,3 +97,7 @@ var output = await this.mQuicktext.get_script(["GetEnvironmentVariable", "COMPUT
 ```
 
 `GetEnvironmentVariable` is the scriptname, `COMPUTERNAME` is the first parameter
+
+## Locate Thunderbird functions
+
+Search the Thunderbird code for related functions to call in your scripts: https://searchfox.org/comm-central/source
