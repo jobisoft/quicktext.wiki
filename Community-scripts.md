@@ -29,6 +29,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
 </td><td> Creates a dynamic greeting depending on the current time. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-Identity">Identity</a>
+</td><td> Change identity (address in FROM field), get the currently active identity or get a list of all supported identities. </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-OpenComposeWindow">OpenComposeWindow</a>
 </td><td> Open a new compose window with a certain subject. </td></tr>
 
@@ -46,7 +49,6 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SpellChecker">SpellChecker</a>
 </td><td> Change spellchecker languages, get the currently active spellchecker language or get a list of all supported spellchecker languages. </td></tr>
-
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-ToFirstOrLastname">ToFirstOrLastname</a>
 </td><td> Combines firstname and lastname into one placeholder, using the lastname as fallback if the firstname is not defined. </td></tr>
