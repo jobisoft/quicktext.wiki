@@ -26,6 +26,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetMailBody">GetMailBody</a>
 </td><td> Retrieve the text of the body of the mail. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetRecipients">GetRecipients</a>
+</td><td> Get recipients of the mail in a list. (similar to what TO=fullname and TO=email returns) </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GoodMorning">GoodMorning</a>
 </td><td> Creates a dynamic greeting depending on the current time. </td></tr>
 
