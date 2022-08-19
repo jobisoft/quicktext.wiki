@@ -1,4 +1,38 @@
-### ATT
+## Table of Contents
+
+<table>
+<tr>
+<td><a href="#ATT"><code>ATT</code></a></td>
+<td><a href="#CLIPBOARD"><code>CLIPBOARD</code></a></td>
+<td><a href="#COUNTER"><code>COUNTER</code></a></td>
+</tr><tr>
+<td><a href="#CURSOR"><code>CURSOR</code></a></td>
+<td><a href="#DATE"><code>DATE</code></a></td>
+<td><a href="#FILE"><code>FILE</code></a></td>
+</tr><tr>
+<td><a href="#FROM"><code>FROM</code></a></td>
+<td><a href="#HEADER"><code>HEADER</code></a></td>
+<td><a href="#IMAGE"><code>IMAGE</code></a></td>
+</tr><tr>
+<td><a href="#INPUT"><code>INPUT</code></a></td>
+<td><a href="#ORGATT"><code>ORGATT</code></a></td>
+<td><a href="#ORGHEADER"><code>ORGHEADER</code></a></td>
+</tr><tr>
+<td><a href="#SCRIPT"><code>SCRIPT</code></a></td>
+<td><a href="#SELECTION"><code>SELECTION</code></a></td>
+<td><a href="#SUBJECT"><code>SUBJECT</code></a></td>
+</tr><tr>
+<td><a href="#TEXT"><code>TEXT</code></a></td>
+<td><a href="#TIME"><code>TIME</code></a></td>
+<td><a href="#TO"><code>TO</code></a></td>
+</tr><tr>
+<td><a href="#URL"><code>URL</code></a></td>
+<td><a href="#VERSION"><code>VERSION</code></a></td>
+<td></td>
+</tr>
+</table>
+
+### `ATT`
 
 `[[ATT=type|separator]]`
 
@@ -15,7 +49,7 @@ Examples:
 
 ***
 
-### CLIPBOARD
+### `CLIPBOARD`
 
 `[[CLIPBOARD]]`
 
@@ -23,7 +57,7 @@ Gets the current clipboard.
 
 ***
 
-### COUNTER
+### `COUNTER`
 
 `[[COUNTER]]`
 
@@ -31,7 +65,7 @@ Returns a counter that increase every time it gets inserted. Could be used to ge
 
 ***
 
-### CURSOR
+### `CURSOR`
 
 `[[CURSOR]]`
 
@@ -39,7 +73,7 @@ Place the cursor at this location after inserting template.
 
 ***
 
-### DATE
+### `DATE`
 
 `[[DATE=type]]`
 
@@ -55,7 +89,7 @@ Examples:
 
 ***
 
-### FILE
+### `FILE`
 
 `[[FILE=path|options]]`
 
@@ -72,7 +106,7 @@ Examples:
 
 ***
 
-### FROM
+### `FROM`
 
 `[[FROM=type]]`
 
@@ -90,7 +124,7 @@ Examples:
 
 ***
 
-### HEADER
+### `HEADER`
 
 `[[HEADER=name|value]]`
 
@@ -106,7 +140,7 @@ Examples:
 
 ***
 
-### IMAGE
+### `IMAGE`
 
 `[[IMAGE=path|type]]`
 
@@ -123,7 +157,7 @@ Examples:
 
 ***
 
-### INPUT
+### `INPUT`
 
 `[[INPUT=name|type|options]]`
 
@@ -141,7 +175,7 @@ Examples:
 
 ***
 
-### ORGATT
+### `ORGATT`
 
 `[[ORGATT=separator]]`
 
@@ -156,7 +190,7 @@ Examples:
 
 ***
 
-### ORGHEADER
+### `ORGHEADER`
 
 `[[ORGHEADER=type|separator]]`
 
@@ -173,7 +207,7 @@ Examples:
 
 ***
 
-### SCRIPT
+### `SCRIPT`
 
 `[[SCRIPT=name|...]]`
 
@@ -191,7 +225,7 @@ Examples:
 
 ***
 
-### SELECTION
+### `SELECTION`
 
 `[[SELECTION]]`
 
@@ -199,7 +233,7 @@ Gets the selected text before a template is being added (and replacing that sele
 
 ***
 
-### SUBJECT
+### `SUBJECT`
 
 `[[SUBJECT]]`
 
@@ -207,7 +241,7 @@ Gets the subject.
 
 ***
 
-### TEXT
+### `TEXT`
 
 `[[TEXT=group|name]]`
 
@@ -224,7 +258,7 @@ Examples:
 
 ***
 
-### TIME
+### `TIME`
 
 `[[TIME=type]]`
 
@@ -240,7 +274,7 @@ Examples:
 
 ***
 
-### TO
+### `TO`
 
 `[[TO=type|separator|last separator]]`
 
@@ -260,7 +294,7 @@ Examples:
 
 ***
 
-### URL
+### `URL`
 
 `[[URL=url|data]]`
 
@@ -279,7 +313,7 @@ Examples:
 
 ***
 
-### VERSION
+### `VERSION`
 
 `[[VERSION=type]]`
 
