@@ -4,7 +4,7 @@ If you are working with [schleuder mailing list](https://schleuder.org/), it's s
 
 ```javascript
 // Get the mail body (see https://github.com/thundernest/quicktext/wiki/Script:-GetMailBody)
-text = this.mQuicktext.get_script(["GetMailBody"])
+text = await this.mQuicktext.get_script(["GetMailBody"])
 
 var resentLines = text.match(/Resent: .*\n/g)
 var fromLines = text.match(/From: .*\n/g)
