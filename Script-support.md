@@ -65,25 +65,25 @@ Call it in your script like so:
 You can also access all the values that you would get by using the tags. There are two types of functions that you can use: 
 
 ```
-this.mQuicktext.get_{tagname}(); 
+await this.mQuicktext.get_{tagname}(); 
 ```
 
 and 
 
 ```
-this.mQuicktext.process_{tagname}(); 
+await this.mQuicktext.process_{tagname}(); 
 ```
 
 with the tagname in lowercase. The get-function is what Quicktext uses to process the tags so the function needs the same variables as the tag does. It takes an array of variables, so for a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
-let firstname = this.mQuicktext.get_to(["firstname"]);
+let firstname = await this.mQuicktext.get_to(["firstname"]);
 ```
 
 The process-function will provide access to the entire dataset. You can dump it into an alert box by calling:
  
 ```
-this.mWindow.alert(JSON.stringify(this.mQuicktext.process_to()));
+this.mWindow.alert(JSON.stringify(await this.mQuicktext.process_to()));
 ```
 
 Most process-functions don't need any variables but some do. You will have to try (we do not know).
