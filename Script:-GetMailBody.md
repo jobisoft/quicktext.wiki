@@ -45,7 +45,7 @@ Then, you can now use it to retrieve the body text in any other script:
 
 `MyWonderfulScript`
 ```javascript
-text = this.mQuicktext.get_script(["GetMailBody"])
+text = await this.mQuicktext.get_script(["GetMailBody"])
 
 //process the text string as you wish
 ```
