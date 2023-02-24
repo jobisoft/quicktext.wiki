@@ -68,7 +68,7 @@ Get the currently active identity: (example: `id1 - John Doe <john@example.com>`
 [[SCRIPT=Identity|getCurrentIdentity]]
 ```
 
-Change spellchecker language to `id2`:
+Change identity to `id2`:
 
 ```
 [[SCRIPT=Identity|setIdentity|id2]]
