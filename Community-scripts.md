@@ -36,7 +36,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 </td><td> Change identity (address in FROM field), get the currently active identity or get a list of all supported identities. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/LastMonth">LastMonth</a>
-</td><td>Gets the name of the last month.</td></tr>
+</td><td>Gets the name of the previous month.</td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-OpenComposeWindow">OpenComposeWindow</a>
 </td><td> Open a new compose window with a certain subject. </td></tr>
