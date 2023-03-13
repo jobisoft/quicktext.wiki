@@ -63,6 +63,6 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 </td><td> This template enables you to apply personalized greetings plus name (nickname) and signatures depending if the mail is new or Re/Fwd. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/LastMonth">LastMonth</a>
-</td><td>Gets the name of the last month. ("Please find an invoice for SCRIPTHERE attached")</td></tr>
+</td><td>Gets the name of the last month.</td></tr>
 
 </table>
