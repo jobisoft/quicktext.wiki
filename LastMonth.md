@@ -2,7 +2,8 @@ This script gets the name of the previous calendar month.
 
 ## Script
 
-```const months = ["December", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November"];
+```
+const months = ["December", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November"];
 
 var date = new Date();
 
