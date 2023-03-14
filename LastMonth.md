@@ -1,8 +1,13 @@
 This script gets the name of the previous calendar month.
 
+It is a special case of the community script <a href="https://github.com/jobisoft/quicktext/wiki/Script:-DateOffset">DateOffset</a> that does the same with:
+```javascript
+[[SCRIPT=DateOffset|0|-1|monthname]]
+```
+
 ## Script
 
-```
+```javascript
 const months = ["December", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November"];
 
 var date = new Date();
