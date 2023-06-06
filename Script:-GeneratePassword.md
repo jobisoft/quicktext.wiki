@@ -22,17 +22,23 @@ return "Password: " + password + "\n";
 
 ## Usage
 
+### Example 1
+
 Generate a password with a length of 20 characters, containing numbers, uppercase letters, lowercase letters and special characters:
 ```
 [[SCRIPT=GeneratePassword]]
 ```
 Example output: Password: Uz4]V6IRWYSO/*wCqiVR
 
+### Example 2
+
 Generate a password with a length of 10 characters, containing numbers, uppercase letters, lowercase letters and special characters:
 ```
 [[SCRIPT=GeneratePassword|10]]
 ```
 Example output: Password: Hruck)q![f
+
+### Example 3
 
 Generate a password with a length of 6 characters, containing numbers only:
 ```
