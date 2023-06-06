@@ -17,6 +17,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-DateOffset">DateOffset</a>
 </td><td> Gets the current date with an offset. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GeneratePassword">GeneratePassword</a>
+</td><td> Generate a random password. </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GetEnvironmentVariable">GetEnvironmentVariable</a>
 </td><td> Get environment variable from the operating system. </td></tr>
 
@@ -40,9 +43,6 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-OpenComposeWindow">OpenComposeWindow</a>
 </td><td> Open a new compose window with a certain subject. </td></tr>
-
-<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-GeneratePassword">OpenComposeWindow</a>
-</td><td> Generate a random password. </td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-RemoveRecipients">RemoveRecipients</a>
 </td><td> Remove recipients of the mail. </td></tr>
