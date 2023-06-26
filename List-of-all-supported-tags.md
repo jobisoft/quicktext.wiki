@@ -39,7 +39,7 @@
 Return the filename of each attachment and optional also its size.
 
 <table>
-<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b> (default) just returns the name and <b>full</b> also returns the file size of each attachment. </td></tr>
+<tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>name</b> (default) just returns the name and <b>full</b> also returns the file size of each attachment. The type <b>modified</b> returns the last modified date of each attachment as unix epoch timestamp. (see #352)</td></tr>
 <tr><td><i> separator </i></td><td> [optional] </td><td> If there are several attachments, this string is used for separating them. Default is ", ". Other examples are "\n" or ",\n". </td></tr>
 </table>
 
