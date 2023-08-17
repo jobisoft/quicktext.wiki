@@ -243,7 +243,7 @@ Gets the subject.
 
 ### `TEXT`
 
-`[[TEXT=group|name]]`
+`[[TEXT=group|name|options]]`
 
 Inserts another template.
 
