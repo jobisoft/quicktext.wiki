@@ -7,7 +7,7 @@
 <td><a href="#counter"><code>COUNTER</code></a></td>
 </tr><tr>
 <td><a href="#cursor"><code>CURSOR</code></a></td>
-<td><a href="#data"><code>DATE</code></a></td>
+<td><a href="#date"><code>DATE</code></a></td>
 <td><a href="#file"><code>FILE</code></a></td>
 </tr><tr>
 <td><a href="#from"><code>FROM</code></a></td>
