@@ -2,32 +2,32 @@
 
 <table>
 <tr>
-<td><a href="#ATT"><code>ATT</code></a></td>
-<td><a href="#CLIPBOARD"><code>CLIPBOARD</code></a></td>
-<td><a href="#COUNTER"><code>COUNTER</code></a></td>
+<td><a href="#att"><code>ATT</code></a></td>
+<td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
+<td><a href="#counter"><code>COUNTER</code></a></td>
 </tr><tr>
-<td><a href="#CURSOR"><code>CURSOR</code></a></td>
-<td><a href="#DATE"><code>DATE</code></a></td>
-<td><a href="#FILE"><code>FILE</code></a></td>
+<td><a href="#cursor"><code>CURSOR</code></a></td>
+<td><a href="#data"><code>DATE</code></a></td>
+<td><a href="#file"><code>FILE</code></a></td>
 </tr><tr>
-<td><a href="#FROM"><code>FROM</code></a></td>
-<td><a href="#HEADER"><code>HEADER</code></a></td>
-<td><a href="#IMAGE"><code>IMAGE</code></a></td>
+<td><a href="#from"><code>FROM</code></a></td>
+<td><a href="#header"><code>HEADER</code></a></td>
+<td><a href="#image"><code>IMAGE</code></a></td>
 </tr><tr>
-<td><a href="#INPUT"><code>INPUT</code></a></td>
-<td><a href="#ORGATT"><code>ORGATT</code></a></td>
-<td><a href="#ORGHEADER"><code>ORGHEADER</code></a></td>
+<td><a href="#input"><code>INPUT</code></a></td>
+<td><a href="#orgatt"><code>ORGATT</code></a></td>
+<td><a href="#orgheader"><code>ORGHEADER</code></a></td>
 </tr><tr>
-<td><a href="#SCRIPT"><code>SCRIPT</code></a></td>
-<td><a href="#SELECTION"><code>SELECTION</code></a></td>
-<td><a href="#SUBJECT"><code>SUBJECT</code></a></td>
+<td><a href="#script"><code>SCRIPT</code></a></td>
+<td><a href="#selection"><code>SELECTION</code></a></td>
+<td><a href="#subject"><code>SUBJECT</code></a></td>
 </tr><tr>
-<td><a href="#TEXT"><code>TEXT</code></a></td>
-<td><a href="#TIME"><code>TIME</code></a></td>
-<td><a href="#TO"><code>TO</code></a></td>
+<td><a href="#text"><code>TEXT</code></a></td>
+<td><a href="#time"><code>TIME</code></a></td>
+<td><a href="#to"><code>TO</code></a></td>
 </tr><tr>
-<td><a href="#URL"><code>URL</code></a></td>
-<td><a href="#VERSION"><code>VERSION</code></a></td>
+<td><a href="#url"><code>URL</code></a></td>
+<td><a href="#version"><code>VERSION</code></a></td>
 <td></td>
 </tr>
 </table>
