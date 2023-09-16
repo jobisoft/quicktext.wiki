@@ -38,7 +38,14 @@ To create an empty profile start Thunderbird with the ```-p``` command line swit
 
 Then create a new profile, install the Quicktext add-on and check if the problem still exists.
 
-## 5. Create an issue
+## 5. Reduce as far as possible
+
+If there is a problem inserting a large Quicktext template into a long email, try to reduce the problem as much as possible.
+
+- Check whether the problem still occurs when you shorten the Quicktext template (create a test template). How can you shorten the Quicktext template as much as possible so that the problem still occurs?
+- Check if the problem still occurs when you shorten the email. How can you shorten the email as much as possible (recipient, message, subject etc.) so that the problem still occurs? Does the problem even occur with a blank email?
+
+## 6. Create an issue
 
 If you tried to solve the problem by following step 1.1, step 1.2 and step 2 without success, then you should create an issue.
 
@@ -49,9 +56,11 @@ Please include the following informations:
 * OS you are using - for example: Windows 10 - 20H2
 * Include the sentence "The problem still exists, if I disable other add-ons", if thats true (see step 2).
 * Include the sentence "The problem still exists, if I use a fresh profile", if thats true (see step 4).
+* Include a reduced and anonymized test template that you can reproduce the problem with (see step 5).
+* Include a reduced and anonymized email that you can reproduce the problem with (see step 5). Send the email source code before applying the template by first clicking save in the compose window. Then navigate to the email draft, select the email, click on "more" and "view source code". Probably only the message part between ```<html>``` and ```</html>``` is relevant.
 * Include any Quicktext related entries from the error console (see step 3).
 
-## 6. Isolate errors in existing profiles
+## 7. Isolate errors in existing profiles
 
 Advanced technique that can be used when a fresh profile has no error (step 4), but an existing (bad) profile has. Proceed with care:
 
