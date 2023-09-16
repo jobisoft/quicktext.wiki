@@ -38,7 +38,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-Identity">Identity</a>
 </td><td> Change identity (address in FROM field), get the currently active identity or get a list of all supported identities. </td></tr>
 
-<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/LastMonth">LastMonth</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-LastMonth">LastMonth</a>
 </td><td>Gets the name of the previous month.</td></tr>
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-OpenComposeWindow">OpenComposeWindow</a>
@@ -68,7 +68,7 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-ToNickname">ToNickname</a>
 </td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
-<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/TemplateByType">TemplateByType</a>
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-TemplateByType">TemplateByType</a>
 </td><td> This template enables you to apply personalized greetings plus name (nickname) and signatures depending if the mail is new or Re/Fwd. </td></tr>
 
 </table>
