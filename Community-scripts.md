@@ -47,6 +47,9 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-RemoveRecipients">RemoveRecipients</a>
 </td><td> Remove recipients of the mail. </td></tr>
 
+<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SaveAsNote">SaveAsNote</a>
+</td><td> Create notes that are stored as usual email messages. </td></tr>
+
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SchleuderResend">SchleuderResend</a>
 </td><td> Creates all the `x-resend: email@email.tld` based on the body of the mail. </td></tr>
 
@@ -70,8 +73,5 @@ A growing collection of useful Quicktext scripts, feel free to contribute.
 
 <tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-TemplateByType">TemplateByType</a>
 </td><td> This template enables you to apply personalized greetings plus name (nickname) and signatures depending if the mail is new or Re/Fwd. </td></tr>
-
-<tr><td> <a href="https://github.com/jobisoft/quicktext/wiki/Script:-SaveAsNote">SaveAsNote</a>
-</td><td> Create notes that are stored as usual email messages. </td></tr>
 
 </table>
