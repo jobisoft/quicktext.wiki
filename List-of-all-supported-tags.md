@@ -2,36 +2,57 @@
 
 <table>
 <tr>
+<td><a href="#alert"><code>ALERT</code></a></td>
 <td><a href="#att"><code>ATT</code></a></td>
 <td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
+</tr>
+<tr>
 <td><a href="#counter"><code>COUNTER</code></a></td>
-</tr><tr>
 <td><a href="#cursor"><code>CURSOR</code></a></td>
 <td><a href="#date"><code>DATE</code></a></td>
+</tr>
+<tr>
 <td><a href="#file"><code>FILE</code></a></td>
-</tr><tr>
 <td><a href="#from"><code>FROM</code></a></td>
 <td><a href="#header"><code>HEADER</code></a></td>
+</tr>
+<tr>
 <td><a href="#image"><code>IMAGE</code></a></td>
-</tr><tr>
 <td><a href="#input"><code>INPUT</code></a></td>
 <td><a href="#orgatt"><code>ORGATT</code></a></td>
+</tr>
+<tr>
 <td><a href="#orgheader"><code>ORGHEADER</code></a></td>
-</tr><tr>
 <td><a href="#script"><code>SCRIPT</code></a></td>
 <td><a href="#selection"><code>SELECTION</code></a></td>
+</tr>
+<tr>
 <td><a href="#subject"><code>SUBJECT</code></a></td>
-</tr><tr>
 <td><a href="#text"><code>TEXT</code></a></td>
 <td><a href="#time"><code>TIME</code></a></td>
+</tr>
+<tr>
 <td><a href="#to"><code>TO</code></a></td>
-</tr><tr>
 <td><a href="#url"><code>URL</code></a></td>
 <td><a href="#version"><code>VERSION</code></a></td>
-<td></td>
 </tr>
 </table>
 
+### `ALERT`
+
+`[[ALERT=body]]`
+
+Show an alert with the given body. Parsing of the template will continue without waiting for the alert to dismissed.
+
+<table>
+<tr><td><i> body </i></td><td> [required] </td><td> The body of text that appears in the alert.</td></tr>
+</table>
+
+Examples:
+
+`[[ALERT=Do not forget to inform our CEO. Do it NOW!]]`
+
+***
 ### `ATT`
 
 `[[ATT=type|separator]]`
