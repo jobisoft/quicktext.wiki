@@ -4,7 +4,7 @@ Introduction
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
 * [List of all supported tags](List-of-all-supported-tags)
-* [Script support](Script-support)
+* [Legacy script support (Quicktext v5 and older)](Legacy-script-support)
 * [Community scripts](Community-scripts)
 * [Sharing templates](Sharing-templates)
 
