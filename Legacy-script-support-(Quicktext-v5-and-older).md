@@ -1,3 +1,5 @@
+**Script support has changed significantly with Quicktext v6. The methods described on this page are deprecated and no longer supported with the release of Quicktext v6.**
+
 Quicktext scripts are created in the Quicktext settings window in the _scripts_ tab. 
 
 ![](https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png)
