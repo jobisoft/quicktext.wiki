@@ -5,6 +5,7 @@ Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
 * [List of all supported tags](List-of-all-supported-tags)
 * [Legacy script support (Quicktext v5)](Legacy-script-support)
+* [WebExtension script support (Quicktext v6)](WebExtension-script-support)
 * [Community scripts](Community-scripts)
 * [Sharing templates](Sharing-templates)
 
