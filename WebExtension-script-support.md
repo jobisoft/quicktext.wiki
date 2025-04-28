@@ -2,7 +2,9 @@ Quicktext scripts are either created internally in the Quicktext settings window
 
 ## Internal Scripts
 
-![](https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png)
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png">
+</p>
 
 Once you have created an internal script with the name "TestScript" you can call it in one of your templates:
 
@@ -10,7 +12,7 @@ Once you have created an internal script with the name "TestScript" you can call
 [[SCRIPT=TestScript]]
 ```
 
-Quicktext scripts are written using the Javascript language, and what ever you return is going to be inserted instead of the SCRIPT tag. A simple script would be something like:
+Quicktext scripts are written using the Javascript language, and whatever you return is going to be inserted instead of the SCRIPT tag. A simple script example:
 
 ```
 var date = new Date();
@@ -20,10 +22,6 @@ else
   return "Good afternoon";
 ```
 
-## External Scripts
-
-_TBD_
-
 ## Passing variables to scripts
 
 If you want to use variables, you can call your template with:
@@ -32,7 +30,7 @@ If you want to use variables, you can call your template with:
 [[SCRIPT=TestScript|myvar]] 
 ```
 
-To get the myvar-value in the script, access the variables array:
+To get the `myvar`-value in the script, access the `variables` array:
 
 ```
 var variable = this.quicktext.variables[0];
@@ -61,14 +59,27 @@ else
   return "Good afternoon " + this.quicktext.variables[0];
 ```
 
-Call it in your script like so:
+Call it in your template like so:
 
 ```
 [[SCRIPT=TestScript|[[TO=firstname]]]]
 ```
+
+## External Scripts
+
+Internal scripts are currently still allowed in Manifest V2, but not by the new standard Manifest V3. Quicktext will support Manifest V2 (and internal scripts) as long as possible. The alternative approach, which is compatible with Manifest V3, is to use an external script add-on, which hosts and executes the scripts. You might want to try out the [community script add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/), which includes scripts maintained by the community.
+
+More information about external scripts and how to create your own script add-on can be found in the [GitHub repository of the community script add-on](https://github.com/jobisoft/quicktext-community-scripts).
+
 ## Using WebExtension APIs
 
-External scripts can use all documented methods of [Thunderbird's WebExtension APIs](https://webextension-api.thunderbird.net/en/stable/).
+External scripts can use all documented methods of [Thunderbird's WebExtension APIs](https://webextension-api.thunderbird.net/en/stable/) via the `browser.*` namespace. Internal scripts can only use the APIs and methods exposed through the `this` object:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/aeaa0ef6-4beb-4df3-9bd7-64651c99ba6b">
+</p>
+
+**Note: All methods of the compose API, which are exposed via `this.compose.*` are automatically acting on the currently active compose window, and you must not specify the first `tabId` parameter.**
 
 ## Advanced usage
 
@@ -84,7 +95,7 @@ and
 await this.quicktext.processTag(tagname, parameters); 
 ```
 
-with the tagname in lowercase. The get-function is what Quicktext uses to process the tags so the function needs the same variables as the tag does. It takes an array of variables, so for a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
+with the tag name in lowercase. The get-function is what Quicktext uses to process the tags, so the function needs the same variables as the tag does. It takes an array of variables. For a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
 let firstname = await this.qicktext.getTag("to", ["firstname"]);
@@ -106,4 +117,4 @@ It is also possible to execute another script by calling:
 var output = await this.quicktext.getTag("script",["GoodMornig", "John"])
 ```
 
-`GoodMorning` is the scriptname, `John` is the first parameter.
+`GoodMorning` is the script name, `John` is the first parameter.
