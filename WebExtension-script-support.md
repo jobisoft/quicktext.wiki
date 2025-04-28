@@ -1,6 +1,6 @@
-Quicktext scripts are either created internally in the Quicktext settings window in the _scripts_ tab, or in an external script add-on. Many useful scripts are available in the [Quicktext Community Script Add-on](https://addons.thunderbird.net/de/thunderbird/addon/quicktext-community-scripts/), which also serves as a base for custom script add-ons.
-
 ## Internal Scripts
+
+Quicktext scripts can be created internally in the Quicktext settings window in the _scripts_ tab:
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png">
@@ -21,6 +21,12 @@ if (date.getHours() < 12)
 else
   return "Good afternoon";
 ```
+
+## External Scripts
+
+Internal scripts are currently still supported in Manifest V2, but not in the new standard Manifest V3. Quicktext will support Manifest V2 (and internal scripts) as long as possible. The alternative approach, which is compatible with Manifest V3, is to use an external script add-on, which hosts and executes the scripts. You might want to try out the [community script add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/), which includes popular scripts maintained by the community.
+
+More information about external scripts and how to create your own script add-on can be found in the [GitHub repository of the community script add-on](https://github.com/jobisoft/quicktext-community-scripts).
 
 ## Passing variables to scripts
 
@@ -64,12 +70,6 @@ Call it in your template like so:
 ```
 [[SCRIPT=TestScript|[[TO=firstname]]]]
 ```
-
-## External Scripts
-
-Internal scripts are currently still allowed in Manifest V2, but not by the new standard Manifest V3. Quicktext will support Manifest V2 (and internal scripts) as long as possible. The alternative approach, which is compatible with Manifest V3, is to use an external script add-on, which hosts and executes the scripts. You might want to try out the [community script add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/), which includes scripts maintained by the community.
-
-More information about external scripts and how to create your own script add-on can be found in the [GitHub repository of the community script add-on](https://github.com/jobisoft/quicktext-community-scripts).
 
 ## Using WebExtension APIs
 
