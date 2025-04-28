@@ -1,4 +1,4 @@
-A growing collection of useful Quicktext scripts, feel free to contribute.
+A growing collection of useful Quicktext scripts, feel free to contribute. These scripts can be copied and used as [internal scripts](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#internal-scripts), or accessed directly through the [community scripts add-on](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#external-scripts)
 
 <table>
 
