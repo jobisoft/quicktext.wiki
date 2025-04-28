@@ -42,7 +42,7 @@
 
 `[[ALERT=body]]`
 
-Show an alert with the given body. Parsing of the template will continue without waiting for the alert to dismissed.
+Show an alert with the given body. Parsing of the template will continue without waiting for the alert to be dismissed.
 
 <table>
 <tr><td><i> body </i></td><td> [required] </td><td> The body of text that appears in the alert.</td></tr>
