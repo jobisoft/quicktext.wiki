@@ -26,7 +26,7 @@ _TBD_
 
 ## Passing variables to scripts
 
-If you want to use variables, you can call your script with:
+If you want to use variables, you can call your template with:
 
 ```
 [[SCRIPT=TestScript|myvar]] 
