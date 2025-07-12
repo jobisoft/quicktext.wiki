@@ -136,6 +136,7 @@ The bodies of the linked functions can be copied and used as [internal scripts](
 </td><td> Combines nickname and firstname into one placeholder, using the firstname as fallback if the nickname is not defined. </td></tr>
 
 </table>
+
 # Other Examples
 
 The following scripts may be an inspiration
