@@ -137,7 +137,7 @@ Gets the value from the from-field. First it tries to get the value from the add
 <tr><td><i> type </i></td><td> [required] </td><td> The type may be <b>email</b>, <b>firstname</b>, <b>lastname</b>, <b>fullname</b>, <b>displayname</b>, <b>nickname</b>, ... </td></tr>
 </table>
 
-A full list of all allowed attributes can be found [here](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Reference/Interface/nsIAbCard).
+A full list of all allowed attributes can be found [here](https://searchfox.org/comm-central/rev/97fafb8294c5f9c9c65d33888a03f89a10b0b19e/mailnews/addrbook/modules/VCardUtils.jsm#310-349).
 
 Examples:
 
