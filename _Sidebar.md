@@ -7,7 +7,7 @@ Getting started
 * [Legacy script support (Quicktext v5)](Legacy-script-support)
 * [WebExtension script support (Quicktext v6)](WebExtension-script-support)
 * [Community scripts](Community-scripts)
-* [Sharing templates](Sharing-templates)
+* [Centrally manage configuration and templates](Centrally-manage-configurations-and-templates)
 
 F.A.Q.
 * [What about Quicktext Pro?](What-about-Quicktext-Pro%3F)
