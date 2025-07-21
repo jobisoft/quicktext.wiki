@@ -30,7 +30,7 @@ Inside the `data` object, you can configure the following keys:
 | `menuCollapse`     | `boolean` | Collapse Quicktext toolbar entries if a group has only one entry. |
 | `popup`            | `boolean` | Enable the Quicktext context menu in the compose window. |
 | `keywordKey`       | `string`  | Keyword trigger key. Options: `Tab`, `Space`, `Enter`, `F2`, `F4`, `F5`, `F8`, `F11`, `F12`. |
-| `shortcutModifier` | `string`  | Shortcut modifier key. Options: `control`, `alt`, or `meta` (macOS). |
+| `shortcutModifier` | `string`  | Shortcut modifier key. Options: `control`, `alt`, or `meta` (Windows Logo key or Mac Command key). |
 | `shortcutTypeAdv`  | `boolean` | Enable advanced shortcut mode (multiple digits instead of just one). |
 
 
