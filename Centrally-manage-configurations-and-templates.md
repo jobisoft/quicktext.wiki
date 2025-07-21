@@ -29,9 +29,9 @@ Inside the `data` object, you can configure the following keys:
 | `defaultImport`    | `string`  | One or more remote URLs (separated by `;`) pointing to JSON template or script files. |
 | `menuCollapse`     | `boolean` | Collapse Quicktext toolbar entries if a group has only one entry. |
 | `popup`            | `boolean` | Enable the Quicktext context menu in the compose window. |
-| `keywordKey`       | `string`  | Shortcut key trigger. Options: `Tab`, `Space`, `Enter`, `F2`, `F4`, `F5`, `F8`, `F11`, `F12`. |
-| `shortcutModifier` | `string`  | Modifier for shortcuts. Options: `control`, `alt`, or `meta` (macOS). |
-| `shortcutTypeAdv`  | `boolean` | Enable advanced shortcut mode. |
+| `keywordKey`       | `string`  | Keyword trigger key. Options: `Tab`, `Space`, `Enter`, `F2`, `F4`, `F5`, `F8`, `F11`, `F12`. |
+| `shortcutModifier` | `string`  | Shortcut modifier key. Options: `control`, `alt`, or `meta` (macOS). |
+| `shortcutTypeAdv`  | `boolean` | Enable advanced shortcut mode (multiple digits instead of just one). |
 
 
 ## File Locations by Operating System
