@@ -1,6 +1,6 @@
 A growing collection of useful Quicktext scripts, feel free to [contribute](https://github.com/jobisoft/quicktext-community-scripts/issues).
 
-The bodies of the linked functions can be copied and used as [internal scripts](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#internal-scripts), or accessed directly through the [community scripts add-on](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#external-scripts).
+The bodies of the linked functions can be copied and used as [internal scripts](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#internal-scripts), or accessed directly through the [Quicktext Community Scripts Add-on](https://github.com/jobisoft/quicktext/wiki/WebExtension-script-support#external-scripts).
 
 <table>
 <tr><td> <a href="https://github.com/jobisoft/quicktext-community-scripts/blob/main/scripts/AddRecipients.mjs">AddRecipients</a>
