@@ -68,7 +68,7 @@ The bodies of the linked functions can be copied and used as [internal scripts](
 
 </table>
 
-# Old descriptions
+# Old descriptions for legacy scripts used in Quicktext v5
 
 <table>
 
