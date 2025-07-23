@@ -24,8 +24,8 @@ Inside the `data` object, you can configure the following keys:
 
 | Property           | Type      | Description |
 |--------------------|-----------|-------------|
-| `templates`        | `object`  | The `templates` object from a Quicktext JSON export. |
-| `scripts`          | `array`   | The `scripts` array from a Quicktext JSON export. |
+| `templates`        | `object`  | The `templates` object from a Quicktext JSON template export. |
+| `scripts`          | `array`   | The `scripts` array from a Quicktext JSON script export. |
 | `defaultImport`    | `string`  | One or more remote URLs (separated by `;`) pointing to JSON template or script files. |
 | `menuCollapse`     | `boolean` | Collapse Quicktext toolbar entries if a group has only one entry. |
 | `popup`            | `boolean` | Enable the Quicktext context menu in the compose window. |
