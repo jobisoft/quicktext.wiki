@@ -72,9 +72,13 @@ Examples:
 
 ### `CLIPBOARD`
 
-`[[CLIPBOARD]]`
+`[[CLIPBOARD=type]]`
 
 Gets the current clipboard.
+
+<table>
+<tr><td><i> type </i></td><td> optional </td><td> The type of the requested clipboard variant. Supported values are: <ul><li><b>plain</b> - Insert the plain text variant (default)</li><li><b>html</b> - Insert the html variant, even if that means to insert visible html code (for example when the template is a text template or the current composer is a plaintext composer.</li><li><b>auto</b> - Insert the html variant if possible, falls back to <b>plain</b> to prevent inserting visible html code.</li></ul></td></tr>
+</table>
 
 ***
 
