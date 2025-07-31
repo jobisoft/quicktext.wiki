@@ -100,19 +100,19 @@ External scripts can use all documented methods of [Thunderbird's WebExtension A
 You can also access all the values that you would get by using the tags. There are two types of functions that you can use: 
 
 ```
-await this.quicktext.getTag(tagname, parameters); 
+await this.quicktext.getTag(tagname, parameter1, parameter2, ...); 
 ```
 
 and 
 
 ```
-await this.quicktext.processTag(tagname, parameters); 
+await this.quicktext.processTag(tagname, parameter1, parameter2, ...); 
 ```
 
 with the tag name in lowercase. The get-function is what Quicktext uses to process the tags, so the function needs the same variables as the tag does. It takes an array of variables. For a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
-let firstname = await this.qicktext.getTag("to", ["firstname"]);
+let firstname = await this.qicktext.getTag("to", "firstname");
 ```
 
 The process-function will provide access to the entire dataset. You can dump it into the console by calling:
@@ -128,7 +128,7 @@ Most process-functions don't need any variables but some do. You will have to tr
 It is also possible to execute another script by calling:
 
 ```
-var output = await this.quicktext.getTag("script",["GoodMornig", "John"])
+var output = await this.quicktext.getTag("script", "GoodMornig", "John")
 ```
 
-`GoodMorning` is the script name, `John` is the first parameter.
+`GoodMorning` is the script name, `John` is the first parameter for the script.
