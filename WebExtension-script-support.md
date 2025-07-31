@@ -109,7 +109,7 @@ and
 await this.quicktext.processTag(tagname, parameter1, parameter2, ...); 
 ```
 
-with the tag name in lowercase. The get-function is what Quicktext uses to process the tags, so the function needs the same variables as the tag does. It takes an array of variables. For a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
+with the tag name in lowercase. The get-function is what Quicktext uses to process the tags, so the function needs the same variables as the tag does. For a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
 let firstname = await this.qicktext.getTag("to", "firstname");
