@@ -1,5 +1,6 @@
 Introduction
 * [What is Quicktext?](What-is-Quicktext%3F)
+* [Why does it need full system access?](Quicktext:-The-Journey-of-a-Legacy-Add%E2%80%90On-Evolving-into-a-Pure-WebExtension)
 
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
