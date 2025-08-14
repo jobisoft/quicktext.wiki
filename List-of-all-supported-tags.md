@@ -167,18 +167,19 @@ Examples:
 
 ### `IMAGE`
 
-`[[IMAGE=path|type]]`
+`[[IMAGE=mode|path|type]]`
 
-Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. If you want an image file to be added as an attachment use the attachment field in the Quicktext settings window.
+Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the ATTACHMENT tag to add an image file as an attachment.
 
 <table>
-<tr><td><i> path </i></td><td> [required] </td><td> The path to the local image file. </td></tr>
+<tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE (only supported in v6.4.2 or later).</td></tr>
+<tr><td><i> source </i></td><td> [required] </td><td> The source, either a local path or a remote URL for the image file. </td></tr>
 <tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>tag</b> (default) provides the whole html <code>img</code> tag and <b>src</b> provides only the attribute <code>src</code> of the html <code>img</code> tag. (For example to specify the attribute <code>alt</code> with an alternative text.) </td></tr>
 </table>
 
 Examples:
 
-`[[IMAGE=C:\picture.png]]` `<img src="[[IMAGE=C:\picture.png|src]]" alt="Cats">`
+`[[IMAGE=FILE|C:\picture.png]]` `<img src="[[IMAGE=FILE|C:\picture.png|src]]" alt="Cats">`
 
 ***
 
