@@ -4,7 +4,7 @@
 <tr>
 <td><a href="#alert"><code>ALERT</code></a></td>
 <td><a href="#att"><code>ATT</code></a></td>
-<td><a href="#attachment"><code>ATTACHMENT</code></a></td>
+<td><a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a></td>
 </tr>
 <tr>
 <td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
@@ -189,11 +189,11 @@ Examples:
 
 `[[IMAGE=mode|source|type]]`
 
-Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
+Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
 
 <table>
 <tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE (only supported in v6.4.2 or later).</td></tr>
-<tr><td><i> source </i></td><td> [required] </td><td> The source, either a local path or a remote URL for the image file. </td></tr>
+<tr><td><i> source </i></td><td> [required] </td><td> The source, either the path of a local image file or the URL of a remote image resource. </td></tr>
 <tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>tag</b> (default) provides the whole html <code>img</code> tag and <b>src</b> provides only the attribute <code>src</code> of the html <code>img</code> tag. (For example to specify the attribute <code>alt</code> with an alternative text.) </td></tr>
 </table>
 
