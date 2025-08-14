@@ -189,7 +189,7 @@ Examples:
 
 `[[IMAGE=mode|source|type]]`
 
-Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
+Gets the content of an image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
 
 <table>
 <tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE (only supported in v6.4.2 or later).</td></tr>
