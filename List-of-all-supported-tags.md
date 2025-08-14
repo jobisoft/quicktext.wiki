@@ -4,36 +4,39 @@
 <tr>
 <td><a href="#alert"><code>ALERT</code></a></td>
 <td><a href="#att"><code>ATT</code></a></td>
-<td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
+<td><a href="#attachment"><code>ATTACHMENT</code></a></td>
 </tr>
 <tr>
+<td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
 <td><a href="#counter"><code>COUNTER</code></a></td>
 <td><a href="#cursor"><code>CURSOR</code></a></td>
-<td><a href="#date"><code>DATE</code></a></td>
 </tr>
 <tr>
+<td><a href="#date"><code>DATE</code></a></td>
 <td><a href="#file"><code>FILE</code></a></td>
 <td><a href="#from"><code>FROM</code></a></td>
-<td><a href="#header"><code>HEADER</code></a></td>
 </tr>
 <tr>
+<td><a href="#header"><code>HEADER</code></a></td>
 <td><a href="#image"><code>IMAGE</code></a></td>
 <td><a href="#input"><code>INPUT</code></a></td>
-<td><a href="#orgatt"><code>ORGATT</code></a></td>
 </tr>
 <tr>
+<td><a href="#orgatt"><code>ORGATT</code></a></td>
 <td><a href="#orgheader"><code>ORGHEADER</code></a></td>
 <td><a href="#script"><code>SCRIPT</code></a></td>
-<td><a href="#selection"><code>SELECTION</code></a></td>
 </tr>
 <tr>
+<td><a href="#selection"><code>SELECTION</code></a></td>
 <td><a href="#subject"><code>SUBJECT</code></a></td>
 <td><a href="#text"><code>TEXT</code></a></td>
-<td><a href="#time"><code>TIME</code></a></td>
 </tr>
 <tr>
+<td><a href="#time"><code>TIME</code></a></td>
 <td><a href="#to"><code>TO</code></a></td>
 <td><a href="#url"><code>URL</code></a></td>
+</tr>
+<tr>
 <td><a href="#version"><code>VERSION</code></a></td>
 </tr>
 </table>
@@ -67,6 +70,23 @@ Return the filename of each attachment and optional also its size.
 Examples:
 
 `[[ATT]]` `[[ATT=full]]`
+
+***
+
+### `ATTACHMENT` (v6.4.2 or later)
+
+`[[ATTACHMENT=mode|source|type]]`
+
+Attach a local file or a remote resource as an attachment.
+
+<table>
+<tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE.</td></tr>
+<tr><td><i> source </i></td><td> [required] </td><td> The source, either the path of a local file or the URL of a remote resource, which should be attached to the message. </td></tr>
+</table>
+
+Examples:
+
+`[[ATTACHMENT=FILE|C:\picture.png]]`
 
 ***
 
@@ -167,9 +187,9 @@ Examples:
 
 ### `IMAGE`
 
-`[[IMAGE=mode|path|type]]`
+`[[IMAGE=mode|source|type]]`
 
-Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the ATTACHMENT tag to add an image file as an attachment.
+Gets the content of a local image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
 
 <table>
 <tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE (only supported in v6.4.2 or later).</td></tr>
