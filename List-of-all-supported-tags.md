@@ -75,7 +75,7 @@ Examples:
 
 ### `ATTACHMENT` (v6.4.2 or later)
 
-`[[ATTACHMENT=mode|source|type]]`
+`[[ATTACHMENT=mode|source|name]]`
 
 Attach a local file or a remote resource as an attachment.
 
