@@ -11,5 +11,5 @@ Getting started
 
 F.A.Q.
 * [What about Quicktext Pro?](What-about-Quicktext-Pro%3F)
-* [Support Thunderbird beta or daily channel?](Support-Thunderbird-beta-or-daily-channel%3F)
+* [Support Thunderbird non-ESR, beta or daily channel?](Support-Thunderbird-non‐ESR,-beta-or-daily-channel%3F)
 * [Troubleshooting](Troubleshooting)
