@@ -1,6 +1,6 @@
 Introduction
 * [What is Quicktext?](What-is-Quicktext%3F)
-* [Quicktext's journey from a legacy Add-on to a modern WebExtension](From-Legacy-Add-On-to-Modern-WebExtension)
+* [Quicktext's journey from a legacy Add-on to a modern WebExtension](Quicktext's-journey-from-a-legacy-Add%E2%80%90on-to-a-modern-WebExtension)
 
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
