@@ -95,7 +95,7 @@ External scripts can use all documented methods of [Thunderbird's WebExtension A
   <img src="https://github.com/user-attachments/assets/aeaa0ef6-4beb-4df3-9bd7-64651c99ba6b">
 </p>
 
-**Note: All methods of the compose API, which are exposed via `this.compose.*` are automatically acting on the currently active compose window, and you must not specify the first `tabId` parameter.**
+> **Note**: All methods of the compose API, which are exposed via `this.compose.*` are automatically acting on the currently active compose window, and you must not specify the first `tabId` parameter.
 
 ## Advanced usage
 

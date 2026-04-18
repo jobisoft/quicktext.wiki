@@ -4,6 +4,7 @@ Introduction
 
 Getting started
 * [Installation and creating a template](Installation-and-creating-a-template)
+* [Storage locations](Storage-locations)
 * [List of all supported tags](List-of-all-supported-tags)
 * [WebExtension script support](WebExtension-script-support)
 * [Community scripts](Community-scripts)

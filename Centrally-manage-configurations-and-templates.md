@@ -2,8 +2,7 @@ This document applies to Quicktext v6.6 or later.
 
 Quicktext allows to centrally manage configurations, templates, and scripts via **managed storage**. These managed properties are imported during Thunderbird startup, are marked as **read-only**, and cannot be modified by the user.
 
-> **Note:**  
-> Using the import option in the Quicktext manager is still supported, but only for remote URLs (`http://` or `https://`). Imports are fetched at startup and re-scanned every 6 hours.
+> **Note:**  Using the import option in the Quicktext manager is still supported, but only for remote URLs (`http://` or `https://`). Imports are fetched at startup and re-scanned every 6 hours.
 
 ### Quicktext Managed Storage Configuration
 

@@ -2,9 +2,9 @@ Quicktext has been a reliable companion for Thunderbird users for over 20 years,
 
 ## The WebExtension Transition
 
-In the past, Add-ons operated with full system privileges, giving them almost limitless functionality. With the introduction of WebExtensions, this model shifted: Add-ons now run in a sandboxed environment with explicit permissions, providing users with greater transparency and security. WebExtensions also ensure compatibility with future Thunderbird updates without requiring constant maintenance for each new release.
+In the past, Add-ons operated with full system privileges, giving them almost limitless functionality. With the introduction of WebExtensions, this model shifted: Add-ons now run in a sandboxed environment with explicit permissions, providing users with greater transparency and security.
 
-When Firefox moved to WebExtensions, it discontinued support for legacy Add-ons, retiring many beloved extensions. The Thunderbird team chose a different path: they continued to allow legacy extensions, but users are prompted to grant "full-access" permission before installation.
+The conversion to a pure WebExtension ensures compatibility with future Thunderbird versions without requiring constant maintenance for each new release. The add-on will also no longer prompt the user to grant the "full-access" permission.
 
 ## The Milestone Plan
 
@@ -21,7 +21,7 @@ The script engine was redesigned to work within the WebExtension security model.
 - **Internal scripts** - evaluated in the compose window context. These work as long as Thunderbird supports Manifest V2, but will not be available under Manifest V3.
 - **External scripts** - hosted and executed by separate script provider Add-ons (e.g., the [Quicktext Community Scripts Add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/)). These communicate with Quicktext via runtime messaging and are fully compatible with Manifest V3.
 
-The old script APIs (`this.mWindow`, `this.mVariables`, `this.mQuicktext`) were replaced by a modern callback API (`this.quicktext.getTag()`, `this.quicktext.processTag()`).
+The old script interfaces (`this.mWindow`, `this.mVariables`, `this.mQuicktext`) were replaced by modern counterparts (`this.quicktext.getTag()`, `this.quicktext.processTag()`).
 
 ### Milestone 3 - Manager UI Rewrite
 
@@ -31,11 +31,11 @@ The Quicktext Manager - previously built using XUL (Thunderbird's legacy UI tool
 
 The final and most complex milestone. Quicktext previously accessed the user's local filesystem directly for templates, attachments, images, and configuration files. This was replaced by the [VFS-Toolkit](https://github.com/thunderbird/webext-support/tree/master/modules/vfs-toolkit), a provider-based virtual file system framework:
 
-- **Template and script storage** moved from the local filesystem into an internal WebExtension storage (OPFS), with support for additional backends like WebDAV or the user's home folder via provider Add-ons.
+- **Template and script storage** moved from the local filesystem into an internal WebExtension storage, with support for [additional backend providers](https://addons.thunderbird.net/search/?q=VFS) like WebDAV or the user's home folder.
 - **Attachments and images** referenced in templates were migrated from local file paths to VFS storage paths, with a Migration Wizard guiding users through the process.
 
 ## Current Status
 
 With Milestone 4 complete, Quicktext is on its way to become a pure WebExtension, no longer requiring the "full-access" permission for its core functionality and not needing updates for new Thunderbird versions (unless new features are added).
 
-The only remaining use of legacy Experiment APIs is the **Migration Wizard**, which needs `FileSystemAccess.readBinaryFile` to copy the user's local files into the VFS storage during the one-time migration. Once a user has completed the migration, these legacy APIs are no longer exercised. They will be removed in a future release once the migration period has passed.
+The only remaining use of legacy Experiment APIs is the **Migration Wizard**, which needs `FileSystemAccess.readBinaryFile` to copy the user's local files into the VFS storage during the one-time migration. Once a user has completed the migration, these legacy APIs are no longer exercised. They will be removed in Quicktext v7, after the migration period has passed.
