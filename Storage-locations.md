@@ -74,6 +74,27 @@ The new storage location will work out of the box, since all paths in the templa
 
 Once the data has been verified in the new storage location, the internal storage can be disabled.
 
+## Adding files to a storage location
+
+Files can be added to a VFS storage location through the Quicktext Manager. On the _Templates_ tab, use the _Add Variable_ menu to insert a VFS image or VFS attachment tag. This opens the VFS file picker, where you can use the _+Files_ button to upload files from your local file system into the storage.
+
+This is particularly important when the Migration Wizard reports templates that could not be migrated automatically. A common case is when the file path in a template is not a fixed string but is constructed dynamically — for example using a script:
+
+```
+[[IMAGE=FILE|C:\signatures\[[SCRIPT=TimeOfDay]].png]]
+```
+
+where the `TimeOfDay` script returns `morning`, `day`, or `evening` depending on the current time. Since the file path is not known at migration time, the automatic migration cannot copy these files for you.
+
+In this case, you need to:
+
+1. Upload all referenced files manually — in this example `morning.png`, `day.png`, and `evening.png` — into the storage location using the _+Files_ button in the file picker.
+2. Update the template to use VFS paths instead:
+
+```
+[[IMAGE=VFS|images/[[SCRIPT=TimeOfDay]].png]]
+```
+
 ## Working with multiple storage locations
 
 When multiple storage locations are active, Quicktext reveals an additional hierarchy level: Each storage location's templates and scripts appear as a separate section. The order of storage locations can be adjusted in the Quicktext Manager under the _Storages_ tab. Imports are listed below the other storage locations.
