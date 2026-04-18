@@ -38,4 +38,4 @@ The final and most complex milestone. Quicktext previously accessed the user's l
 
 With Milestone 4 complete, Quicktext is on its way to become a pure WebExtension, no longer requiring the "full-access" permission for its core functionality and not needing updates for new Thunderbird versions (unless new features are added).
 
-The only remaining use of legacy Experiment APIs is the **Migration Wizard**, which needs `FileSystemAccess.readBinaryFile` to copy the user's local files into the VFS storage during the one-time migration. Once a user has completed the migration, these legacy APIs are no longer exercised. They will be removed in Quicktext v7, after the migration period has passed.
+The only remaining use of legacy Experiment APIs is the **Migration Wizard**, which needs `FileSystemAccess.readBinaryFile` to copy the user's local files into the VFS storage during the one-time migration. Once a user has completed the migration, these legacy APIs are no longer exercised. They will be removed in Quicktext&nbsp;v7, after the migration period has passed.
