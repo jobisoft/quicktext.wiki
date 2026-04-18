@@ -70,13 +70,20 @@ This is particularly useful when migrating from the default internal Quicktext s
 4. Right-click the `quicktext` folder in the internal Quicktext storage and select _Copy_. Then switch to the provider storage and use _Paste here_ (as shown in the screenshots).
 5. Select the `default.json` file in the provider storage to complete the setup.
 
+<table align="center" width="800"><tr><td width="400" align="center"><img width="400" alt="file-picker-copy-folder" src="https://github.com/user-attachments/assets/482ddc7d-22a9-4594-8f42-7db6b6f23f4e" /></td><td width="400" align="center"><img width="400" alt="file-picker-paste-here" src="https://github.com/user-attachments/assets/97172e5f-7abd-4967-b377-8d8c4a1eaef0" /></td></tr></table>
+
 The new storage location will work out of the box, since all paths in the templates are relative and resolve the same way in any storage.
 
 Once the data has been verified in the new storage location, the internal storage can be disabled.
 
+<table align="center" width="800"><tr><td width="400" align="center"><img width="400" alt="storage-selection-with-two-storages" src="https://github.com/user-attachments/assets/48c56c2a-9dcb-4e6f-9270-6caa7bb7746e" /></td><td width="400" align="center"><img width="400" alt="template-tab-with-two-storages" src="https://github.com/user-attachments/assets/8fb8d4d5-db58-4470-af5e-1f3d70cb2de6" /></td></tr></table>
+
+
 ## Adding files to a storage location
 
 Files can be added to a VFS storage location through the Quicktext Manager. On the _Templates_ tab, use the _Add Variable_ menu to insert a VFS image or VFS attachment tag. This opens the VFS file picker, where you can use the _+Files_ button to upload files from your local file system into the storage.
+
+<table align="center" width="800"><tr><td width="400" align="center"><img width="400" alt="template-tab-add-vfs-image" src="https://github.com/user-attachments/assets/74382495-cc7c-4b3e-a465-b4dae6eaa0fc" /></td><td width="400" align="center"><img width="400" alt="file-picker-add-files" src="https://github.com/user-attachments/assets/44b23f92-bf28-43f9-be94-fce620113b03" /></td></tr></table>
 
 This is particularly important when the Migration Wizard reports templates that could not be migrated automatically. A common case is when the file path in a template is not a fixed string but is constructed dynamically — for example using a script:
 
