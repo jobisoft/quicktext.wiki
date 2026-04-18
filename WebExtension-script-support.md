@@ -1,3 +1,5 @@
+This document applies to Quicktext v6.6 or later.
+
 ## Internal Scripts
 
 Quicktext scripts can be created internally in the Quicktext settings window in the _scripts_ tab:
@@ -24,7 +26,7 @@ else
 
 ## External Scripts
 
-Internal scripts are currently still supported in Manifest V2, but not in the new standard Manifest V3. Quicktext will support Manifest V2 (and internal scripts) as long as possible. The alternative approach, which is compatible with Manifest V3, is to use an external script add-on, which hosts and executes the scripts. You might want to try out the [Quicktext Community Scripts Add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/), which includes popular scripts maintained by the community.
+Internal scripts are currently still supported in Manifest V2, but not in the new standard Manifest V3. Quicktext will support Manifest V2 (and internal scripts) as long as possible. The alternative approach, which is compatible with Manifest V3, is to use an external script Add-on, which hosts and executes the scripts. You might want to try out the [Quicktext Community Scripts Add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/), which includes popular scripts maintained by the community.
 
 The `CSCRIPT` tag will use a script from the installed *Quicktext Community Scripts Add-on*. To include the [AddRecipients](https://github.com/jobisoft/quicktext-community-scripts/blob/main/scripts/AddRecipients.mjs) script:
 
@@ -32,15 +34,15 @@ The `CSCRIPT` tag will use a script from the installed *Quicktext Community Scri
 [[CSCRIPT=AddRecipients|to|user@inter.net]]
 ```
 
-A list of all scripts available in the *Quicktext Community Scripts Add-on* can be found in the [GitHub repository of the community script add-on](https://github.com/jobisoft/quicktext-community-scripts/tree/main/scripts).
+A list of all scripts available in the *Quicktext Community Scripts Add-on* can be found in the [GitHub repository of the community script Add-on](https://github.com/jobisoft/quicktext-community-scripts/tree/main/scripts).
 
-This repository also serves as a blueprint for custom script add-ons. Clone it, add custom scripts and modify its [`id`](https://github.com/jobisoft/quicktext-community-scripts/blob/main/manifest.json#L10) to something unique. Execute your own scripts via the `ESCRIPT` tag by specifying your unique add-on id :
+This repository also serves as a blueprint for custom script Add-ons. Clone it, add custom scripts and modify its [`id`](https://github.com/jobisoft/quicktext-community-scripts/blob/main/manifest.json#L10) to something unique. Execute your own scripts via the `ESCRIPT` tag by specifying your unique Add-on id :
 
 ```
 [[ESCRIPT=something.unique@my.custom.scripts|AwesomeFunction|to|user@inter.net]]
 ```
 
-This will execute `AwesomeFunction('to','user@inter.net')`, a function provided by the custom scripts add-on whose `id` is `something.unique@my.custom.scripts`.
+This will execute `AwesomeFunction('to','user@inter.net')`, a function provided by the custom scripts Add-on whose `id` is `something.unique@my.custom.scripts`.
 
 ## Passing variables to scripts
 
@@ -112,7 +114,7 @@ await this.quicktext.processTag(tagname, parameter1, parameter2, ...);
 with the tag name in lowercase. The get-function is what Quicktext uses to process the tags, so the function needs the same variables as the tag does. For a tag like `[[TO=firstname]]` you would get the same value in a script by calling:
 
 ```
-let firstname = await this.qicktext.getTag("to", "firstname");
+let firstname = await this.quicktext.getTag("to", "firstname");
 ```
 
 The process-function will provide access to the entire dataset. You can dump it into the console by calling:
@@ -128,7 +130,7 @@ Most process-functions don't need any variables but some do. You will have to tr
 It is also possible to execute another script by calling:
 
 ```
-var output = await this.quicktext.getTag("script", "GoodMornig", "John")
+var output = await this.quicktext.getTag("script", "GoodMorning", "John")
 ```
 
 `GoodMorning` is the script name, `John` is the first parameter for the script.

@@ -1,14 +1,14 @@
-Sometimes Thunderbird updates contain changes that affect add-on compatibilities of Quicktext and other addons for some or all users. Here is a list of things to check when facing any problems.
+Sometimes Thunderbird updates contain changes that affect Add-on compatibilities of Quicktext and other addons for some or all users. Here is a list of things to check when facing any problems.
 
 ## 1. Update
 
-First of all check if you are using the latest Version of [Thunderbird](https://www.thunderbird.net) and [Quicktext](https://addons.thunderbird.net/addon/quicktext/versions/). As Quicktext is actively maintained this usually fixes compatibility problems. Note that Thunderbird beta versions are probably not yet supported by Quicktext.
+First of all check if you are using the latest Version of [Thunderbird](https://www.thunderbird.net) and [Quicktext](https://addons.thunderbird.net/addon/quicktext/versions/). As Quicktext is actively maintained this usually fixes compatibility problems.
 
 ### 1.1 Update Quicktext
 
-Go to your add-on manager, click on the gear icon and search for updates.
+Go to your Add-on manager, click on the gear icon and search for updates.
 
-Check if the version number from the Quicktext add-on matches the [latest version available](https://addons.thunderbird.net/addon/quicktext/versions/).
+Check if the version number from the Quicktext Add-on matches the [latest version available](https://addons.thunderbird.net/addon/quicktext/versions/).
 
 ### 1.2 Update Thunderbird
 
@@ -16,11 +16,11 @@ Click the Thunderbird menu icon, select "Help" and "About thunderbird" and searc
 
 Check if the version number from Thunderbird matches the [latest version available](https://www.thunderbird.net).
 
-## 2. Disable other add-ons
+## 2. Disable other Add-ons
 
-Sometimes the added functions of other add-ons interfere with Quicktext. Go to your add-on manager and try to disable all other add-ons. Restart Thunderbird and try if there is still a problem.
+Sometimes the added functions of other Add-ons interfere with Quicktext. Go to your Add-on manager and try to disable all other Add-ons. Restart Thunderbird and try if there is still a problem.
 
-Note that uninstalling and reinstalling Quicktext or other add-ons, will probably delete your data.
+Note that uninstalling and reinstalling Quicktext or other Add-ons, will probably delete your data.
 
 ## 3. Error console
 
@@ -36,7 +36,7 @@ To create an empty profile start Thunderbird with the ```-p``` command line swit
 
 ```"C:\Program Files\Mozilla Thunderbird\thunderbird.exe" -p```
 
-Then create a new profile, install the Quicktext add-on and check if the problem still exists.
+Then create a new profile, install the Quicktext Add-on and check if the problem still exists.
 
 ## 5. Reduce as far as possible
 
@@ -54,7 +54,7 @@ Please include the following informations:
 * Version number of Thunderbird - for example: 91.0.3
 * Version number of Quicktext - for example: 4.1
 * OS you are using - for example: Windows 10 - 20H2
-* Include the sentence "The problem still exists, if I disable other add-ons", if thats true (see step 2).
+* Include the sentence "The problem still exists, if I disable other Add-ons", if thats true (see step 2).
 * Include the sentence "The problem still exists, if I use a fresh profile", if thats true (see step 4).
 * Include a reduced and anonymized test template that you can reproduce the problem with (see step 5).
 * Include a reduced and anonymized email that you can reproduce the problem with (see step 5). Send the email source code before applying the template by first clicking save in the compose window. Then navigate to the email draft, select the email, click on "more" and "view source code". Probably only the message part between ```<html>``` and ```</html>``` is relevant.

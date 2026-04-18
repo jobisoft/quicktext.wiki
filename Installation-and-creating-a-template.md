@@ -1,18 +1,16 @@
 ### Installation
 
-1. Open Thunderbird and choose _Add-ons_ -> _Add-ons_ from the Thunderbird application menu. Enter "Quicktext" into the search field and install it from the results list. You may also [download](https://addons.mozilla.org/thunderbird/addon/quicktext/) and install Quicktext manually.
-
-2. Restart Thunderbird to finish the installation. 
+1. Open Thunderbird and choose _Add-ons_ -> _Add-ons_ from the Thunderbird application menu. Enter "Quicktext" into the search field and install it from the results list. You may also [download](https://addons.thunderbird.net/addon/quicktext/) and install Quicktext manually.
 
 ### Configuration
 
-3. Now you need to set up Quicktext to be able to use it: Open the _Quicktext Settings Window_ by clicking on the Quicktext Icon in the main Thunderbird window or in the message compose window:
+2. Now you need to set up Quicktext to be able to use it: Open the _Quicktext Manager_ by clicking on the Quicktext Icon in the main Thunderbird window or in the message compose window:
 
 <p align="center">
  <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/quicktext-settings.png">
 </p>
 
-4. Navigate to the page _Templates_ and create a group and a template
+3. Navigate to the page _Templates_ and create a group and a template
 
 <p align="center">
  <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/settings.png">
@@ -31,7 +29,7 @@ As seen in the screenshot, the template was also given the keyword `gr` and a sh
 
 ### Usage
 
-5. Open a new compose window, select your _John Doe_ identity, add _Jane Doe_ as a recipient and choose _Greetings_ -> _Informal_ from the Quicktext menu below the formatting toolbar. 
+4. Open a new compose window, select your _John Doe_ identity, add _Jane Doe_ as a recipient and choose _Greetings_ -> _Informal_ from the compose context menu: 
 
 <p align="center">
  <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/usage.PNG">

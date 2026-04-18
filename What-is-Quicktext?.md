@@ -11,8 +11,7 @@ If you want to stylize (e.g. **bold**) the text make sure you insert as HTML and
 </p>
 
 There are many easy ways to insert a template:
-* by toolbar (as seen in the above images)
-* by adding a button to the main-toolbar
+* via the `Quicktext` button in the compose window toolbar
 * you can right-click and choose a template
 * you can set up shortcuts like `Alt+1` to insert a specific template
 * via the keyword feature (just add a keyword to a template and then write that word in the email and press TAB, the keyword is then replaced by the template)

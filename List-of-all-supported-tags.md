@@ -1,3 +1,5 @@
+This document applies to Quicktext v6.6 or later.
+
 ## Table of Contents
 
 <table>
@@ -13,31 +15,31 @@
 </tr>
 <tr>
 <td><a href="#date"><code>DATE</code></a></td>
-<td><a href="#file"><code>FILE</code></a></td>
 <td><a href="#from"><code>FROM</code></a></td>
+<td><a href="#header"><code>HEADER</code></a></td>
 </tr>
 <tr>
-<td><a href="#header"><code>HEADER</code></a></td>
 <td><a href="#image"><code>IMAGE</code></a></td>
 <td><a href="#input"><code>INPUT</code></a></td>
+<td><a href="#orgatt"><code>ORGATT</code></a></td>
 </tr>
 <tr>
-<td><a href="#orgatt"><code>ORGATT</code></a></td>
 <td><a href="#orgheader"><code>ORGHEADER</code></a></td>
 <td><a href="#script"><code>SCRIPT</code></a></td>
+<td><a href="#selection"><code>SELECTION</code></a></td>
 </tr>
 <tr>
-<td><a href="#selection"><code>SELECTION</code></a></td>
 <td><a href="#subject"><code>SUBJECT</code></a></td>
 <td><a href="#text"><code>TEXT</code></a></td>
+<td><a href="#time"><code>TIME</code></a></td>
 </tr>
 <tr>
-<td><a href="#time"><code>TIME</code></a></td>
 <td><a href="#to"><code>TO</code></a></td>
 <td><a href="#url"><code>URL</code></a></td>
+<td><a href="#version"><code>VERSION</code></a></td>
 </tr>
 <tr>
-<td><a href="#version"><code>VERSION</code></a></td>
+<td><a href="#vfsfile"><code>VFSFILE</code></a></td>
 </tr>
 </table>
 
@@ -73,20 +75,21 @@ Examples:
 
 ***
 
-### `ATTACHMENT` (v6.4.2 or later)
+### `ATTACHMENT`
 
 `[[ATTACHMENT=mode|source|name]]`
 
-Attach a local file or a remote resource as an attachment.
+Attach a file from the template's associated storage or a remote resource as an attachment.
 
 <table>
-<tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE.</td></tr>
-<tr><td><i> source </i></td><td> [required] </td><td> The source, either the path of a local file or the URL of a remote resource, which should be attached to the message. </td></tr>
+<tr><td><i> mode </i></td><td> [required] </td><td> Sets the source mode: <b>VFS</b> (the template's associated storage) or <b>URL</b> (remote resource). VFS mode is only available for templates in a storage location, not for imported or managed templates.</td></tr>
+<tr><td><i> source </i></td><td> [required] </td><td> A path in the associated storage (VFS mode) or the URL of a remote resource (URL mode). </td></tr>
+<tr><td><i> name </i></td><td> [optional] </td><td> A custom filename for the attachment. Defaults to the leaf name of the source path. </td></tr>
 </table>
 
 Examples:
 
-`[[ATTACHMENT=FILE|C:\picture.png]]`
+`[[ATTACHMENT=VFS|attachments/document.pdf]]` `[[ATTACHMENT=URL|https://example.com/file.zip]]`
 
 ***
 
@@ -97,7 +100,7 @@ Examples:
 Gets the current clipboard.
 
 <table>
-<tr><td><i> type </i></td><td> optional </td><td> The type of the requested clipboard variant. Supported values are: <ul><li><b>plain</b> - Insert the plain text variant (default)</li><li><b>html</b> - Insert the html variant, even if that means to insert visible html code (for example when the template is a text template or the current composer is a plaintext composer.</li><li><b>auto</b> - Insert the html variant if possible, falls back to <b>plain</b> to prevent inserting visible html code.</li></ul></td></tr>
+<tr><td><i> type </i></td><td> optional </td><td> The type of the requested clipboard variant. Supported values are: <ul><li><b>plain</b> - Insert the plain text variant (default)</li><li><b>html</b> - Insert the html variant, even if that means to insert visible html code (for example when the template is a text template or the current composer is a plaintext composer).</li><li><b>auto</b> - Insert the html variant if possible, falls back to <b>plain</b> to prevent inserting visible html code.</li></ul></td></tr>
 </table>
 
 ***
@@ -133,21 +136,6 @@ Examples:
 `[[DATE]]` `[[DATE=long]]`
 
 ***
-
-### `FILE`
-
-`[[FILE=path|options]]`
-
-Gets the content of a local plain text file (UTF8 encoded). For remote files use URL and if you want a file to be added as an attachment use the attachment field in the Quicktext settings window.
-
-<table>
-<tr><td><i> path </i></td><td> [required] </td><td> The path to the local file. </td></tr>
-<tr><td><i> options</i></td><td> [optional] </td><td> Comma separated list of options. Supported options: <ul><li>strip_html_comments - Remove HTML comments from file before inserting it</li><li>force_as_text - Insert file as plain text in HTML composer (v6.*)</li></ul></td></tr>
-</table>
-
-Examples:
-
-`[[FILE=C:\file.txt]]`
 
 ***
 
@@ -189,17 +177,17 @@ Examples:
 
 `[[IMAGE=mode|source|type]]`
 
-Gets the content of an image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
+Gets the content of an image file and places it inline into the email. Can only be used in HTML templates. Use the <a href="#attachment"><code>ATTACHMENT</code></a> tag to add an image file as an attachment.
 
 <table>
-<tr><td><i> mode </i></td><td> [optional] </td><td> Sets the source mode, either FILE or URL. Defaults to FILE (only supported in v6.4.2 or later).</td></tr>
-<tr><td><i> source </i></td><td> [required] </td><td> The source, either the path of a local image file or the URL of a remote image resource. </td></tr>
+<tr><td><i> mode </i></td><td> [required] </td><td> Sets the source mode: <b>VFS</b> (the template's associated storage) or <b>URL</b> (remote resource). VFS mode is only available for templates in a storage location, not for imported or managed templates.</td></tr>
+<tr><td><i> source </i></td><td> [required] </td><td> A path in the associated storage (VFS mode) or the URL of a remote image resource (URL mode). </td></tr>
 <tr><td><i> type </i></td><td> [optional] </td><td> A type of <b>tag</b> (default) provides the whole html <code>img</code> tag and <b>src</b> provides only the attribute <code>src</code> of the html <code>img</code> tag. (For example to specify the attribute <code>alt</code> with an alternative text.) </td></tr>
 </table>
 
 Examples:
 
-`[[IMAGE=FILE|C:\picture.png]]` `<img src="[[IMAGE=FILE|C:\picture.png|src]]" alt="Cats">`
+`[[IMAGE=VFS|images/logo.png]]` `<img src="[[IMAGE=VFS|images/logo.png|src]]" alt="Logo">`
 
 ***
 
@@ -291,7 +279,7 @@ Gets the subject.
 
 `[[TEXT=group|name|options]]`
 
-Inserts another template.
+Inserts another template from the same storage location.
 
 <table>
 <tr><td><i> group </i></td><td> required </td><td> The name of the group that the text is in.</td></tr>
@@ -374,3 +362,20 @@ Gets the version of Thunderbird you are using.
 Examples:
 
 `[[VERSION]]` `[[VERSION=number]]`
+
+***
+
+### `VFSFILE`
+
+`[[VFSFILE=path|options]]`
+
+Gets the content of a plain text file (UTF-8 encoded) from the template's associated storage and inserts it into the message body. For remote files use <a href="#url"><code>URL</code></a>. To add a file as an attachment, use the <a href="#attachment"><code>ATTACHMENT</code></a> tag. Only available for templates in a storage location, not for imported or managed templates.
+
+<table>
+<tr><td><i> path </i></td><td> [required] </td><td> A path in the template's associated storage. </td></tr>
+<tr><td><i> options</i></td><td> [optional] </td><td> Comma separated list of options. Supported options: <ul><li>strip_html_comments - Remove HTML comments from file before inserting it</li><li>force_as_text - Insert file as plain text in HTML composer</li></ul></td></tr>
+</table>
+
+Examples:
+
+`[[VFSFILE=files/signature.html]]` `[[VFSFILE=files/disclaimer.txt|force_as_text]]`
