@@ -1,9 +1,21 @@
-Welcome to the Quicktext wiki!
+## Welcome to the Quicktext wiki!
 
-[Quicktext](https://addons.thunderbird.net/addon/quicktext/) is a [Thunderbird](https://www.thunderbird.net/) extension, which has been created by Emil Hesslow. However, he was no longer able to update Quicktext or provide any kind of support. Thankfully he changed the license of Quicktext to MPL 2.0, so I could continue to update the extension and make it work with the most recent version of Thunderbird.
+[Quicktext](https://addons.thunderbird.net/addon/quicktext/) is an Add-on for [Thunderbird](https://www.thunderbird.net/) that lets you create and manage reusable email templates. Templates can include dynamic content through tags — recipient names, dates, images, attachments, and more — making it easy to compose consistent emails with just a few clicks or keystrokes.
 
-I will try to keep Quicktext going, but support will be limited. You may use the [issue section](https://github.com/jobisoft/quicktext/issues) of this repository to report bugs.
+### Key features
 
-Most documents and images in this wiki are taken directly from the original Quicktext documentation written by Emil Hesslow.
+- **Template tags** — Insert dynamic content like recipient names, dates, clipboard content, inline images, and file attachments.
+- **Keywords and shortcuts** — Trigger templates by typing a keyword or pressing a keyboard shortcut directly in the compose window.
+- **Scripts** — Extend templates with custom JavaScript logic, either built-in or via external script Add-ons.
+- **Multiple storage locations** — Organize templates across local, imported, or managed storages, with support for external backends like WebDAV.
+- **Central management** — Administrators can deploy templates organization-wide through enterprise policies.
 
-**The latest release and a change log can be found on [addons.thunderbird.net](https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/versions/)**.
+### History
+
+Quicktext was originally created by Emil Hesslow, who maintained it for many years. In 2018, John Bieling took over development and has since kept the extension working across every major Thunderbird release. The Add-on has been fully migrated to the modern WebExtension framework, ensuring long-term compatibility without requiring updates for each new Thunderbird version.
+
+### Links
+
+- [Latest releases and changelog](https://addons.thunderbird.net/en-US/thunderbird/addon/quicktext/versions/)
+- [Report bugs or request features](https://github.com/jobisoft/quicktext/issues)
+- [Source code](https://github.com/jobisoft/quicktext)
