@@ -7,7 +7,7 @@
 2. Now you need to set up Quicktext to be able to use it: Open the _Quicktext Manager_ by clicking on the Quicktext Icon in the main Thunderbird window or in the message compose window:
 
 <p align="center">
- <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/quicktext-settings.png">
+  <img width="386" height="190" alt="image" src="https://github.com/user-attachments/assets/145e81ef-9a74-4533-ae62-9cd04129efd2" />
 </p>
 
 3. Navigate to the page _Templates_ and create a group and a template
