@@ -1,13 +1,15 @@
 Quicktext is an extension for Thunderbird that lets you create templates that can be easily inserted into your own emails. Using Thunderbird, Quicktext is the perfect tool to help you quickly answer routine, repetitive emails. Quicktext performs both simple and complex tasks.
 
-<table align="center" width="800"><tr><td width="400" align="center"><img src="https://user-images.githubusercontent.com/5830621/40053114-5e6aef24-5840-11e8-9b4b-47d9c5a5af56.png"></td><td width="400" align="center"><img src="https://user-images.githubusercontent.com/5830621/40053121-6484a0b2-5840-11e8-8447-1e8767e22447.png"></td></tr></table>
+<table align="center" width="800"><tr><td width="400" align="center">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/33751856-956f-4a6c-911e-b8a778226b72" />
+</td><td width="400" align="center"><img width="400" alt="image" src="https://github.com/user-attachments/assets/bd5d0671-a323-4969-bbe7-75f4b86ccbfb" /></td></tr></table>
 
 For example, you can use variables like `[[TO=firstname]]` to personalize your emails. You can also specify the subject and which attachments to add when creating a template for your email.
 
 If you want to stylize (e.g. **bold**) the text make sure you insert as HTML and use the corresponding HTML tag (e.g. ``<strong>bold</strong>``).
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/settings.png">
+  <img width="800" height="650" alt="greetings-informal-template" src="https://github.com/user-attachments/assets/ee9e983d-c21e-4c53-ac9e-f1fc7fdcc769" />
 </p>
 
 There are many easy ways to insert a template:
