@@ -13,7 +13,7 @@
 3. Navigate to the page _Templates_ and create a group and a template
 
 <p align="center">
- <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/settings.png">
+  <img width="800" height="650" alt="greetings-informal-template" src="https://github.com/user-attachments/assets/ee9e983d-c21e-4c53-ac9e-f1fc7fdcc769" />
 </p>
 
 A simple template could look like this. It will add the basic email content and move the cursor to the position defined by the `CURSOR` variable:
@@ -32,7 +32,7 @@ As seen in the screenshot, the template was also given the keyword `gr` and a sh
 4. Open a new compose window, select your _John Doe_ identity, add _Jane Doe_ as a recipient and choose _Greetings_ -> _Informal_ from the compose context menu: 
 
 <p align="center">
- <img src="https://raw.githubusercontent.com/jobisoft/quicktext/TB78/screenshoots/usage.PNG">
+  <img width="711" height="552" alt="usage-menu" src="https://github.com/user-attachments/assets/31a41d79-0b89-46a0-a801-339a1b5b6802" />
 </p>
 
 At the current cursor location in the message pane the following text should appear:
