@@ -5,7 +5,7 @@ This document applies to Quicktext v6.6 or later.
 Quicktext scripts can be created internally in the Quicktext settings window in the _scripts_ tab:
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/5830621/40065203-7dfb9d2c-5861-11e8-9987-dcf9d8f0e9c5.png">
+<img width="800" height="519" alt="test-script" src="https://github.com/user-attachments/assets/51130510-0c34-48f5-837c-ced778732503" />
 </p>
 
 Once you have created an internal script with the name "TestScript" you can call it in one of your templates:
