@@ -14,7 +14,7 @@ There are three types of storage locations:
 
 The default internal Quicktext storage is created automatically when the Add-on is first installed.
 
-> **Note:** Data in the default internal Quicktext storage is static. Files uploaded to it are not connected to local files on the user's computer and are not updated when local files change. This is sufficient for most users, but if Quicktext needs access to live data that can change on a regular basis, an external VFS provider must be used.
+> **Note:** Data in the default internal Quicktext storage is static. Files uploaded to it are not connected to local files on the user's computer and are not updated when local files change. This is sufficient for most users, but if Quicktext needs access to live data that can change on a regular basis, an external VFS provider or the URL-based variants of the respective tags (`IMAGE=URL`, `ATTACHMENT=URL`) must be used.
 
 ## VFS storage
 
