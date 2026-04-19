@@ -31,7 +31,7 @@ Certain tags can reference resources within the same storage location:
 For example, a company logo stored in the storage location can be embedded in every outgoing email:
 
 ```
-[[IMAGE=VFS|images/logo.png]]
+[[IMAGE=VFS|/quicktext/images/logo.png]]
 ```
 
 Additionally, templates can use external scripts provided by separate Add-ons (e.g., the [Quicktext Community Scripts Add-on](https://addons.thunderbird.net/addon/quicktext-community-scripts/)). See [WebExtension script support](WebExtension-script-support) for details.
@@ -60,7 +60,7 @@ Because imports and managed storage locations are not backed by a VFS, the `VFSF
 
 ## Moving data to a different storage location
 
-All file paths used in templates (e.g., in `IMAGE=VFS` or `ATTACHMENT=VFS` tags) are relative to the storage location. This means the same templates will work in any VFS storage without modification, as long as the folder structure is preserved.
+All file paths used in templates (e.g., in `IMAGE=VFS` or `ATTACHMENT=VFS` tags) are absolute paths within the storage location. This means the same templates will work in any VFS storage without modification, as long as the folder structure is preserved.
 
 This is particularly useful when migrating from the default internal Quicktext storage to an external VFS provider — for example, to regain access to live data that updates on a regular basis. The process is as follows:
 
@@ -72,7 +72,7 @@ This is particularly useful when migrating from the default internal Quicktext s
 
 <table align="center" width="800"><tr><td width="400" align="center"><img width="400" alt="file-picker-copy-folder" src="https://github.com/user-attachments/assets/482ddc7d-22a9-4594-8f42-7db6b6f23f4e" /></td><td width="400" align="center"><img width="400" alt="file-picker-paste-here" src="https://github.com/user-attachments/assets/97172e5f-7abd-4967-b377-8d8c4a1eaef0" /></td></tr></table>
 
-The new storage location will work out of the box, since all paths in the templates are relative and resolve the same way in any storage.
+The new storage location will work out of the box, since all paths in the templates are absolute within the storage and resolve the same way in any storage.
 
 Once the data has been verified in the new storage location, the internal storage can be disabled.
 
@@ -99,7 +99,7 @@ In this case, you need to:
 2. Update the template to use VFS paths instead:
 
 ```
-[[IMAGE=VFS|images/[[SCRIPT=TimeOfDay]].png]]
+[[IMAGE=VFS|/quicktext/images/[[SCRIPT=TimeOfDay]].png]]
 ```
 
 ## Working with multiple storage locations

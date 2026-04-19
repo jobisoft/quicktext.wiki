@@ -89,7 +89,7 @@ Attach a file from the template's associated storage or a remote resource as an 
 
 Examples:
 
-`[[ATTACHMENT=VFS|attachments/document.pdf]]` `[[ATTACHMENT=URL|https://example.com/file.zip]]`
+`[[ATTACHMENT=VFS|/quicktext/attachments/document.pdf]]` `[[ATTACHMENT=URL|https://example.com/file.zip]]`
 
 ***
 
@@ -187,7 +187,7 @@ Gets the content of an image file and places it inline into the email. Can only 
 
 Examples:
 
-`[[IMAGE=VFS|images/logo.png]]` `<img src="[[IMAGE=VFS|images/logo.png|src]]" alt="Logo">`
+`[[IMAGE=VFS|/quicktext/images/logo.png]]` `<img src="[[IMAGE=VFS|/quicktext/images/logo.png|src]]" alt="Logo">`
 
 ***
 
@@ -378,4 +378,4 @@ Gets the content of a plain text file (UTF-8 encoded) from the template's associ
 
 Examples:
 
-`[[VFSFILE=files/signature.html]]` `[[VFSFILE=files/disclaimer.txt|force_as_text]]`
+`[[VFSFILE=/quicktext/files/signature.html]]` `[[VFSFILE=/quicktext/files/disclaimer.txt|force_as_text]]`
