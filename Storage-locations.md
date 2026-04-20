@@ -6,8 +6,8 @@ Quicktext organizes templates, scripts, and associated files (images, attachment
 
 There are three types of storage locations:
 
-| Type | Editable | Source |
-|------|----------|--------|
+| Type | Supports associated files | Source |
+|------|---------------------------|--------|
 | **VFS** | Yes | A virtual file system, either the default internal Quicktext storage or a storage provided through an external VFS provider (WebDAV, local home folder, ...) |
 | **Import** | No | Fetched from a remote URL |
 | **Managed** | No | Pushed via enterprise policy |
