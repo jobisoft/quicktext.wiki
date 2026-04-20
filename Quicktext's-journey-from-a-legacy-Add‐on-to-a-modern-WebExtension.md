@@ -12,7 +12,7 @@ Quicktext's transition was carried out over four milestones.
 
 ### Milestone 1 - Parser Rewrite
 
-Roughly 80% of Quicktext's parser code was rewritten to use WebExtension APIs. Legacy XML configuration files from the user's disk (`templates.xml` and `scripts.xml`) were migrated to the WebExtension local storage. The Add-on still supports importing legacy XML files, but the data is now saved as JSON and exporting templates and scripts will always create JSON files.
+Roughly 80% of Quicktext's code was rewritten to use WebExtension APIs. Legacy XML configuration files from the user's disk (`templates.xml` and `scripts.xml`) were migrated to the WebExtension local storage. The Add-on still supports importing legacy XML files, but the data is now saved as JSON and exporting templates and scripts will always create JSON files.
 
 ### Milestone 2 - Script Engine Update
 
