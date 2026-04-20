@@ -2,7 +2,7 @@ This document applies to Quicktext v6.6 or later.
 
 ## Overview
 
-Quicktext organizes templates, scripts, and associated files (images, attachments, text snippets) in **storage locations**. Each storage location is a self-contained unit that holds template definitions, scripts and associated files. You can have multiple storage locations active at the same time.
+Quicktext organizes templates, scripts, and associated files (images, attachments, text snippets) in **storage locations**. Each storage location is a self-contained unit that holds template definitions, scripts and - if supported - associated files. You can have multiple storage locations active at the same time.
 
 There are three types of storage locations:
 
