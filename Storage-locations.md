@@ -40,7 +40,7 @@ Additionally, templates can use external scripts provided by separate Add-ons (e
 
 An import is a read-only storage location whose templates and scripts are fetched from a remote URL. Imports are useful for distributing shared templates across a team without requiring enterprise policy.
 
-Imports can be added in the Quicktext Manager under the _Imports_ tab. Each import needs a URL pointing to a JSON file that contains templates and scripts in the same format as a VFS storage location.
+Imports can be added in the Quicktext Manager under the _Imports_ tab. Each import needs a URL pointing to a JSON file that contains templates and scripts in the same JSON format as the config files used in a VFS storage location.
 
 They are fetched automatically at Thunderbird startup and re-fetched every 6 hours. If a fetch fails, the previously loaded data is preserved until the next successful fetch.
 
