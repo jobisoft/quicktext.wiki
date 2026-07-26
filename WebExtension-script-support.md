@@ -125,6 +125,28 @@ console.log(JSON.stringify(await this.quicktext.processTag("to")));
 
 Most process-functions don't need any variables but some do. You will have to try (we do not know).
 
+### Detecting a cancelled input
+
+The `[[INPUT]]` tag opens a prompt. By default a cancelled prompt (Cancel, `Esc`, or closing the window) returns the same empty string `""` as pressing OK with an empty field, so a script cannot tell the two apart.
+
+To distinguish them, pass a trailing options object with `nullOnAbort: true`. A cancelled prompt then resolves to `null` instead of `""`, mirroring the native `window.prompt()` (`null` = cancel, `""` = OK with empty input):
+
+```
+let answer = await this.quicktext.getTag("input", "Message", "text", { nullOnAbort: true });
+if (answer === null) {
+  // the user cancelled the prompt
+} else {
+  // the user pressed OK; answer may be "" (empty) or the entered text
+}
+```
+
+The options object must be the **last** argument and is recognised because it is an object (all tag variables are plain strings). Without it, the legacy behaviour is unchanged. If you prefer an exception over a `null` check, throw it yourself:
+
+```
+let answer = await this.quicktext.getTag("input", "Message", "text", { nullOnAbort: true });
+if (answer === null) throw new Error("Input cancelled");
+```
+
 ### Executing other scripts
 
 It is also possible to execute another script by calling:
