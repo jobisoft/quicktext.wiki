@@ -6,7 +6,7 @@ This document applies to Quicktext v6.6 or later.
 <tr>
 <td><a href="#alert"><code>ALERT</code></a></td>
 <td><a href="#att"><code>ATT</code></a></td>
-<td><a href="#attachment-v642-or-later"><code>ATTACHMENT</code></a></td>
+<td><a href="#attachment"><code>ATTACHMENT</code></a></td>
 </tr>
 <tr>
 <td><a href="#clipboard"><code>CLIPBOARD</code></a></td>
