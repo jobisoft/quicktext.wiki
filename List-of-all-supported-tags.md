@@ -279,7 +279,7 @@ Gets the subject.
 
 `[[TEXT=group|name|options]]`
 
-Inserts another template from the same storage location.
+Inserts another template. The template is looked up in the storage location of the template being inserted first. If it is not found there, the other active storage locations are searched in the order of the storage list (v7.0.2 or later), see [Templates from other storage locations](Storage-locations#templates-from-other-storage-locations). A storage location only matches if it has a group with exactly this name which contains a template with exactly this name: a template with the same name in a different group does not match.
 
 <table>
 <tr><td><i> group </i></td><td> required </td><td> The name of the group that the text is in.</td></tr>

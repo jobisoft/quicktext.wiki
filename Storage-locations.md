@@ -22,7 +22,7 @@ A VFS storage is an independent virtual file system. The default internal Quickt
 
 Certain tags can reference resources within the same storage location:
 
-- [`TEXT`](List-of-all-supported-tags#text) - Include the body of another template
+- [`TEXT`](List-of-all-supported-tags#text) - Include the body of another template (other storage locations are searched as well, see [below](#templates-from-other-storage-locations))
 - [`SCRIPT`](List-of-all-supported-tags#script) - Execute a script
 - [`VFSFILE`](List-of-all-supported-tags#vfsfile) - Insert the content of a text file into the message body
 - [`IMAGE=VFS`](List-of-all-supported-tags#image) - Embed an image inline in the message
@@ -106,3 +106,22 @@ In this case, you need to:
 
 When multiple storage locations are active, Quicktext reveals an additional hierarchy level: Each storage location's templates and scripts appear as a separate section. The order of storage locations can be adjusted in the Quicktext Manager under the _Storages_ tab. Imports are listed below the other storage locations.
 
+### Templates from other storage locations
+
+_v7.0.2 or later_
+
+A [`TEXT`](List-of-all-supported-tags#text) tag is resolved in the storage location of the template being inserted first. If the requested template is not found there, Quicktext searches the other active storage locations in the order of the storage list (imports last) and uses the first match. This allows templates shared by a team (for example a company footer provided as an import, through an enterprise policy or on a WebDAV storage) to be used in personal templates:
+
+```
+Best regards,
+Your Name
+
+[[TEXT=Company|Footer]]
+```
+
+A template found in another storage location is evaluated within its own storage location: tags inside it (`TEXT`, `SCRIPT`, `IMAGE=VFS`, `ATTACHMENT=VFS`, `VFSFILE`) refer to that storage location, not to the one of the personal template. The shared footer therefore always works the same, wherever it is used.
+
+Notes:
+- A template in the storage location of the template being inserted always takes precedence. A personal template with the same group and name overrides a shared one.
+- If several other storage locations contain a template with the same group and name, the one higher in the storage list is used. The order can be changed in the Quicktext Manager.
+- Only `TEXT` looks into other storage locations. Scripts and files can be used through a shared template that references them.
